@@ -4,10 +4,10 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from figure_tools import *
 
 DIR="optical_fields"
-NAMES=tuple([f"fig3ab_saod550_lat_time_{ev}.csv" for ev in events]+
+NAMES=tuple([f"saod550_lat_time_{ev}.csv" for ev in events]+
     [f"saod550_regional_series_{s}_corrected.csv" for s in scens]+
-    [f"fig3d_extinction550_lat_alt_{ev}_peak_month{m}.csv" for ev,m in zip(events,[9,10])]+
-    ["fig3_extinction_weighted_layer_altitude.csv"])
+    [f"extinction550_lat_alt_{ev}_peak_month{m}.csv" for ev,m in zip(events,[9,10])]+
+    ["extinction_weighted_layer_altitude.csv"])
 
 def curve(ax,x,y,ev):
     ax.plot(x,y,color=CO[ev],marker=M[ev],lw=1,ls=LS[ev],ms=2.55,mew=.4,markevery=[6,12,18,24,30],zorder=5)

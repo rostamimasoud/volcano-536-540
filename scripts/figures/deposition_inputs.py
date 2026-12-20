@@ -18,11 +18,11 @@ import warnings
 
 from matplotlib.transforms import blended_transform_factory
 
-FILES = ("fig2_deposition.csv", "fig2c_sulfur_intervals_corrected.csv",
+FILES = ("deposition.csv", "sulfur_intervals_corrected.csv",
          "joint_density_536_RAW_TF2_corrected.csv", "joint_density_540_TF1_corrected.csv",
          "joint_density_credible_levels.csv", "vssi_marginal_densities.csv")
 BRANCH = {"536": "536_RAW_TF2", "540": "540_TF1"}
-STEM = "Paper1_Fig2_DepositionSulfur_v1"
+STEM = "deposition_sulfur_v1"
 DPI = 600
 check = S.check
 

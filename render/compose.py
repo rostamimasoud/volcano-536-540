@@ -114,7 +114,7 @@ def prepare(key, temp, cache):
         path=(ROOT/row["repository_file"]).resolve(strict=True)
         need(path.is_relative_to(ROOT) and sha(path)==row["sha256"],row["id"])
     if key=="1":
-        land=json.loads((ROOT/"catalog"/"figures.json").read_text(encoding="utf8"))["1"]["land"]
+        land=json.loads((ROOT/"catalog"/"figures.json").read_text(encoding="utf8"))["sites_isotopes"]["land"]
         need(all(sha(cache/f)==digest for f,digest in land.items()),"Natural Earth 50m land cache")
     # The event counts and pressure labels refer to two master tables.
     if key in ("1","S1","5"):

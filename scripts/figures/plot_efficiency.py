@@ -4,7 +4,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from figure_tools import *
 
 DIR="efficiency"
-NAMES=("fig4a_eta_and_asymmetry_summary.csv","fig4bcd_per_draw_metrics.csv")
+NAMES=("eta_and_asymmetry_summary.csv","per_draw_metrics.csv")
 
 def draw(f,opt,report):
     sums,draws=[S.records(opt.data/DIR/n) for n in NAMES]

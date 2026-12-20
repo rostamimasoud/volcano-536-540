@@ -30,7 +30,7 @@ ink, gray = S.INK, "#444E55"
 mm = 25.4 / 72
 width_mm = 183
 check = S.check
-stem = "Paper1_Fig2_DepositionSulfur_v2"
+stem = "deposition_sulfur_v2"
 style = {"font.family": ["Arial"], "pdf.fonttype": 42, "svg.fonttype": "none",
          "svg.hashsalt": "core-comparison", "xtick.labelsize": 6.25,
          "ytick.labelsize": 6.5, "axes.labelsize": 7, "lines.linewidth": 0.65}

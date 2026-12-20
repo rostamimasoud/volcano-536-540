@@ -7,7 +7,7 @@ from matplotlib.collections import PolyCollection
 from matplotlib.transforms import Affine2D
 from matplotlib.cm import ScalarMappable
 D="longwave"
-NAMES=[f"fig3ab_saod550_lat_time_{e}.csv" for e in events]
+NAMES=[f"saod550_lat_time_{e}.csv" for e in events]
 def draw(f,opt,report):
     # Axonometric camera in millimetres. x toward viewer, y away. All cells are rendered.
     # Parallel rays and a detached floor separate the plan view from the surface.

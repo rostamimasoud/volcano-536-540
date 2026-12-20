@@ -1,4 +1,4 @@
 figure,panel,id,expected_directory,expected_file,repository_file,sha256,use
-S6,a,P37,summer_context,historical_mpi_members.csv,data/plot/summer_context/historical_mpi_members.csv,20e1e9d539996ec3a09180204314b32d28e2ff59ab3c5e81ee9b519f0a9b4c7c,"Member-level summer temperature anomalies and paired difference, °C"
-S6,a QA,P38,summer_context,historical_mpi_paired_summary.csv,data/plot/summer_context/historical_mpi_paired_summary.csv,4be9e651ff64b674223d3d0e6512ada2b33de63c2f8d0204d08851c1c749512c,Reported paired summary for each region
-S6,b,P39,summer_context,proxy_530_550.csv,data/plot/summer_context/proxy_530_550.csv,ee436d845c9788e1ede1d3ad9693c011ce9f32ebaa2c367924f1e18e1fbac336,"Alps and Altai summer temperature reconstructions and bounds, °C"
+summer_context,a,P37,summer_context,historical_mpi_members.csv,data/plot/summer_context/historical_mpi_members.csv,20e1e9d539996ec3a09180204314b32d28e2ff59ab3c5e81ee9b519f0a9b4c7c,"Member-level summer temperature anomalies and paired difference, °C"
+summer_context,a QA,P38,summer_context,historical_mpi_paired_summary.csv,data/plot/summer_context/historical_mpi_paired_summary.csv,4be9e651ff64b674223d3d0e6512ada2b33de63c2f8d0204d08851c1c749512c,Reported paired summary for each region
+summer_context,b,P39,summer_context,proxy_530_550.csv,data/plot/summer_context/proxy_530_550.csv,ee436d845c9788e1ede1d3ad9693c011ce9f32ebaa2c367924f1e18e1fbac336,"Alps and Altai summer temperature reconstructions and bounds, °C"

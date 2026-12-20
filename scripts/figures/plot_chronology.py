@@ -4,7 +4,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from figure_tools import *
 
 D="chronology"
-NAMES=["Figure2_Chronology_Registry.csv","Figure2_Event_Object_Registry.csv"]
+NAMES=["Chronology_Registry.csv","Event_Object_Registry.csv"]
 def draw(f,opt,report):
     dates,obs=[S.records(opt.data/D/n) for n in NAMES]
     check(len(dates)==6 and len(obs)==5,"Registry counts")

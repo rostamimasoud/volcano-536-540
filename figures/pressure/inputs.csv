@@ -1,3 +1,3 @@
 figure,panel,id,expected_directory,expected_file,repository_file,sha256,use
-5,"a,b",P16,pressure,pressure_summary_corrected.csv,data/plot/pressure/pressure_summary_corrected.csv,4f454b936f3625e2fa3b5f426e89e058e0c64ae8ff48f3f9a3cb4be9ae60f1a4,Weighted northern efficiency and integral by pressure setting
-5,c,T11,pressure,fig5c_event_ratios.csv,data/tables/Table_event_ratios_536_over_540.csv,9f1c93206996a8a8218380a003cea951604df9ed8873244ab5aed5d2e4c21c1b,Ratios of medians for same-month scenarios
+pressure,"a,b",P16,pressure,pressure_summary_corrected.csv,data/plot/pressure/pressure_summary_corrected.csv,4f454b936f3625e2fa3b5f426e89e058e0c64ae8ff48f3f9a3cb4be9ae60f1a4,Weighted northern efficiency and integral by pressure setting
+pressure,c,T11,pressure,event_ratios.csv,data/tables/Table_event_ratios_536_over_540.csv,9f1c93206996a8a8218380a003cea951604df9ed8873244ab5aed5d2e4c21c1b,Ratios of medians for same-month scenarios

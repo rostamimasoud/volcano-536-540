@@ -1,4 +1,4 @@
 figure,panel,id,expected_directory,expected_file,repository_file,sha256,use
-S4,a,P32,particle_size,reff_persistence_by_scenario.csv,data/plot/particle_size/reff_persistence_by_scenario.csv,595049034b62c51a939392fab8bcef3695023b7984d963fab590b4dc84385654,Global size statistics in µm and e-folding persistence in months
-S4,b,P33,particle_size,reff_lat_alt_536_month9.csv,data/plot/particle_size/reff_lat_alt_536_month9.csv,b6ab83de2bde0d439fda402682f1ac2807e1f8904af276e787dd3a8bf8fc8b80,"536 local effective radius at month 9, µm"
-S4,c,P34,particle_size,reff_lat_alt_540_month10.csv,data/plot/particle_size/reff_lat_alt_540_month10.csv,fe272e48851f4ea13e8f0b6421a73eb5741f1aa4b40cf96519ab98aba5dc1dd4,"540 local effective radius at month 10, µm"
+particle_size,a,P32,particle_size,reff_persistence_by_scenario.csv,data/plot/particle_size/reff_persistence_by_scenario.csv,595049034b62c51a939392fab8bcef3695023b7984d963fab590b4dc84385654,Global size statistics in µm and e-folding persistence in months
+particle_size,b,P33,particle_size,reff_lat_alt_536_month9.csv,data/plot/particle_size/reff_lat_alt_536_month9.csv,b6ab83de2bde0d439fda402682f1ac2807e1f8904af276e787dd3a8bf8fc8b80,"536 local effective radius at month 9, µm"
+particle_size,c,P34,particle_size,reff_lat_alt_540_month10.csv,data/plot/particle_size/reff_lat_alt_540_month10.csv,fe272e48851f4ea13e8f0b6421a73eb5741f1aa4b40cf96519ab98aba5dc1dd4,"540 local effective radius at month 10, µm"
