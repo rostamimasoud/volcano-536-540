@@ -4,7 +4,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from figure_tools import *
 
 from plot_optical_fields import annotate
-D="FigS3_ensemble_spread"
+D="optical_uncertainty"
 files={D:[f"saod550_lat_time_{s}_{k}_corrected.csv" for s in scens for k in ("median","q05","q95")]}
 def draw(f,opt,report):
     report["hash_plot_optical_fields"]=S.sha(HERE/"plot_optical_fields.py")

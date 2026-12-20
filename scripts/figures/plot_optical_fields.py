@@ -3,7 +3,7 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from figure_tools import *
 
-DIR="Fig3_aerosol_optics"
+DIR="optical_fields"
 NAMES=tuple([f"fig3ab_saod550_lat_time_{ev}.csv" for ev in events]+
     [f"saod550_regional_series_{s}_corrected.csv" for s in scens]+
     [f"fig3d_extinction550_lat_alt_{ev}_peak_month{m}.csv" for ev,m in zip(events,[9,10])]+

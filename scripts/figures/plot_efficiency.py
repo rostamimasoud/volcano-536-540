@@ -3,7 +3,7 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from figure_tools import *
 
-DIR="Fig4_efficiency_confinement"
+DIR="efficiency"
 NAMES=("fig4a_eta_and_asymmetry_summary.csv","fig4bcd_per_draw_metrics.csv")
 
 def draw(f,opt,report):

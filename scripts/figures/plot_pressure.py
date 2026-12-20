@@ -3,7 +3,7 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from figure_tools import *
 
-DIR="Fig5_injection_pressure"
+DIR="pressure"
 NAMES=("fig5ab_pressure_summary_corrected.csv","fig5c_event_ratios.csv")
 levels=np.array([30,100,150])
 months_used=["JAN","JUL"]

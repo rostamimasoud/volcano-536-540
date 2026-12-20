@@ -3,7 +3,7 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from figure_tools import *
 
-D="FigS6_european_JJA_context"
+D="summer_context"
 NAMES=["historical_mpi_members.csv","historical_mpi_paired_summary.csv","proxy_530_550.csv"]
 def draw(f,opt,report):
     ms,ss,proxy=[S.records(opt.data/D/n) for n in NAMES]

@@ -3,7 +3,7 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from figure_tools import *
 
-D="FigS1_chronology"
+D="chronology"
 NAMES=["Figure2_Chronology_Registry.csv","Figure2_Event_Object_Registry.csv"]
 def draw(f,opt,report):
     dates,obs=[S.records(opt.data/D/n) for n in NAMES]

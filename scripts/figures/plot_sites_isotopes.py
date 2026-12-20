@@ -6,7 +6,7 @@ from figure_tools import *
 import shapefile
 import cartopy.crs as crs
 from matplotlib.collections import PolyCollection
-DIR="Fig1_evidence_design"
+DIR="sites_isotopes"
 NAMES=("Figure1_V3_Core_Site_Registry.csv","isotope_overworld_fractions.csv","tephra_and_multiple_source_notes.csv")
 def base(ax,north,cache,report):
     # Only pre-existing local boundaries. Never invoke Cartopy's downloader.

@@ -3,8 +3,8 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from figure_tools import *
 
-D="FigS2_prior_posterior_correction"
-F="Fig2_deposition_sulfur"
+D="prior_correction"
+F="deposition_sulfur"
 branches=["536_RAW_TF2","540_TF1"]
 files={D:["vssi_marginal_densities.csv","rraw_prior_densities.csv"]+[f"joint_density_{b}_as_coded.csv" for b in branches]+["joint_density_credible_levels.csv"],
        F:[f"joint_density_{b}_corrected.csv" for b in branches]}

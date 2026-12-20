@@ -106,7 +106,7 @@ def dimensions(key):
 
 
 def prepare(key, temp, cache):
-    src=ROOT/"figures"/("Fig"+key)/"inputs.csv"
+    src=ROOT/"figures"/MODULES[key][5:]/"inputs.csv"
     if key=="S5":
         src=ROOT/"catalog"/"diagnostic_inputs.csv"
     rows=base.rows(src)
@@ -441,7 +441,7 @@ def assemble(key,tmp,cache):
     single_columns=[]
     if key=="2":
         m=importlib.import_module("plot_deposition_sulfur")
-        fig,record["panels"]=m.assemble("B",m.old.load(tmp/"Fig2_deposition_sulfur"))
+        fig,record["panels"]=m.assemble("B",m.old.load(tmp/"deposition_sulfur"))
         axes={a.get_label():a for a in fig.axes}
         need(len(axes)==6,"Fig. 2 plot, joint and marginal axes")
         by_text(axes["a"].texts,"No event-integrated\nvalue for 536 CE").set_text("540 CE only")

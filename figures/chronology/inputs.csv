@@ -1,0 +1,3 @@
+figure,panel,id,expected_directory,expected_file,repository_file,sha256,use
+S1,a,P40,chronology,Figure2_Chronology_Registry.csv,data/plot/chronology/Figure2_Chronology_Registry.csv,0220085c1332d29eec03a998f87074ed65f558ceecadf814a392004e8b13f3f1,"Chronology windows and composite point, CE"
+S1,b,P41,chronology,Figure2_Event_Object_Registry.csv,data/plot/chronology/Figure2_Event_Object_Registry.csv,ba87e65f28f9b28bd2cf06494c22d5cf330cb307369da2a9f9f877d919ee9467,Evidence classes and record counts

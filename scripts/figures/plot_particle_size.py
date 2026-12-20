@@ -4,7 +4,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from figure_tools import *
 
 from plot_optical_fields import annotate
-D="FigS4_size_and_persistence"
+D="particle_size"
 NAMES=["figS4a_reff_persistence_by_scenario.csv","figS4b_reff_lat_alt_536_month9.csv","figS4b_reff_lat_alt_540_month10.csv"]
 def draw(f,opt,report):
     report["hash_plot_optical_fields"]=S.sha(HERE/"plot_optical_fields.py")

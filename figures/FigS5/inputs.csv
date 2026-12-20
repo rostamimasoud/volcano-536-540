@@ -1,3 +1,0 @@
-figure,panel,id,expected_directory,expected_file,repository_file,sha256,use
-S5,a,P09,FigS5_3D_SAOD_surface,fig3ab_saod550_lat_time_536.csv,data/plot/Fig3/fig3ab_saod550_lat_time_536.csv,19e71a117126b48bae13611d17cecbcb5f0d146442b2fb42b1a56eca9a950979,536 three-dimensional view of Fig. 3a
-S5,b,P10,FigS5_3D_SAOD_surface,fig3ab_saod550_lat_time_540.csv,data/plot/Fig3/fig3ab_saod550_lat_time_540.csv,f4faec53e3dac1a232604839c781008a35787db1f01f57795fc02a6adb2ba91f,540 three-dimensional view of Fig. 3b
