@@ -1,7 +1,7 @@
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from paper1_figure_tools import *
+from figure_tools import *
 
 D="FigS6_european_JJA_context"
 NAMES=["historical_mpi_members.csv","historical_mpi_paired_summary.csv","proxy_530_550.csv"]

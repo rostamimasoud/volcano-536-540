@@ -140,7 +140,7 @@ def prepare(key, temp, cache):
 
 def map_profiles(f,opt,report):
     """Selected Fig. 3. Use all 70 saved heights and label the height trace separately."""
-    from paper1_figure_tools import (axis, bar, check, eventkey, events, field, fmt_decimal,
+    from figure_tools import (axis, bar, check, eventkey, events, field, fmt_decimal,
         gray, grid, latitude, letter, months, scens, S, text, tint, triple, CO, LS, M)
     from plot_fig3 import DIR, NAMES, curve, annotate
     d=opt.data/DIR
@@ -219,7 +219,7 @@ def map_profiles(f,opt,report):
 
 def timeline(f,opt,report):
     """Selected Fig. S1. The timeline shares the data columns of its evidence table."""
-    from paper1_figure_tools import (S, axis, check, letter, Rectangle, deep, CO, text, eventkey,
+    from figure_tools import (S, axis, check, letter, Rectangle, deep, CO, text, eventkey,
                                      gray, note, ink, light, M)
     from plot_figS1 import D, NAMES
     dates,obs=[S.records(opt.data/D/n) for n in NAMES]
@@ -279,7 +279,7 @@ def timeline(f,opt,report):
 
 def particles(f,opt,report):
     """Selected Fig. S4. Use five explicit panel labels and retain all stored masks."""
-    from paper1_figure_tools import (axis, bar, check, choice, eventkey, events, field, gray, grid,
+    from figure_tools import (axis, bar, check, choice, eventkey, events, field, gray, grid,
         latitude, letter, points, S, text, triple, ink, light, symbol)
     from plot_fig3 import annotate
     from plot_figS4 import D, NAMES
@@ -341,7 +341,7 @@ def longwave(fig, folder, report):
 
     from matplotlib.lines import Line2D
     from matplotlib.transforms import ScaledTranslation
-    from paper1_figure_tools import CO as COLOURS, M as MARK, ink as INK, S, check
+    from figure_tools import CO as COLOURS, M as MARK, ink as INK, S, check
 
     GRID = "#D5DFE3"
     def table(name):
@@ -597,7 +597,7 @@ def main():
     args=cli.parse_args()
     ROOT=args.root.resolve(strict=True)
     args.out=args.out.resolve()
-    need(all(not args.out.is_relative_to(ROOT/d) for d in ("data","paper1","figures","archive","climate","scripts")),
+    need(all(not args.out.is_relative_to(ROOT/d) for d in ("data","render","figures","archive","climate","scripts")),
          "Choose a fresh output directory outside stored releases and inputs")
     need(not args.out.exists() or not any(args.out.iterdir()),"Use a new empty destination")
     keys=args.keys or KEYS

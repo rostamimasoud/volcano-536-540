@@ -8,7 +8,7 @@ depth and shows that the ranking of the two eruptions reverses when the optical
 response is averaged over the Northern Hemisphere instead of the globe.
 
 - `analysis/` runs the sulfur-mass inference and the optical summaries.
-- `scripts/` and `paper1/` generate the figures and check the reported values.
+- `scripts/` and `render/` generate the figures and check the reported values.
 - `data/tables/` holds the model outputs reported in the paper.
 - `data/plot/` holds the values behind each figure.
 - `climate/` holds the longwave-absorption calculations and the reader for the
@@ -19,7 +19,7 @@ response is averaged over the Northern Hemisphere instead of the globe.
 Install the dependencies in `requirements.txt`, then run
 
 ```
-python -I -B paper1/verify_values.py
+python -I -B render/verify_values.py
 python -I -B scripts/check_repository.py
 python -I -B scripts/test_repository.py
 ```
@@ -27,7 +27,7 @@ python -I -B scripts/test_repository.py
 The figures are redrawn with
 
 ```
-python -I -B paper1/compose.py --out build/selected --svg
+python -I -B render/compose.py --out build/selected --svg
 ```
 
 ## Input data

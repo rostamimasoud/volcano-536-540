@@ -1,7 +1,7 @@
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from paper1_figure_tools import *
+from figure_tools import *
 
 D="FigS2_prior_posterior_correction"
 F="Fig2_deposition_sulfur"

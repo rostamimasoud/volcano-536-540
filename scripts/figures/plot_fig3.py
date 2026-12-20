@@ -1,7 +1,7 @@
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from paper1_figure_tools import *
+from figure_tools import *
 
 DIR="Fig3_aerosol_optics"
 NAMES=tuple([f"fig3ab_saod550_lat_time_{ev}.csv" for ev in events]+

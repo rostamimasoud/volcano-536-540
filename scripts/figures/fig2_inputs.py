@@ -10,7 +10,7 @@ import numpy as np
 from PIL import Image
 
 HERE = Path(__file__).resolve().parent
-spec = importlib.util.spec_from_file_location("paper1_style", HERE / "paper1_style.py")
+spec = importlib.util.spec_from_file_location("style", HERE / "style.py")
 S = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(S)
 from matplotlib import colors, ticker, patheffects

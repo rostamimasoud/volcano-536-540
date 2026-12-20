@@ -13,7 +13,7 @@
     "S5",
     "S6"
   ],
-  "selection": "paper1",
+  "selection": "render",
   "main": 5,
   "supplement": 6,
   "archive": 16,
@@ -674,8 +674,8 @@
   },
   "code": {
     "scripts/render.py": "400d8212a7ef1ef40646d333e9491498751e872f2ca0570846cba48e7293d60a",
-    "scripts/figures/paper1_style.py": "6f93dc9ece0bf2b810df455e45d495a30ba720d53c7d8b2e3a1a435b741c57b1",
-    "scripts/figures/paper1_figure_tools.py": "81215d051b4cdc32710550f098d5f4831d643c68565c85754829d7c55bf941d5",
+    "scripts/figures/style.py": "6f93dc9ece0bf2b810df455e45d495a30ba720d53c7d8b2e3a1a435b741c57b1",
+    "scripts/figures/figure_tools.py": "81215d051b4cdc32710550f098d5f4831d643c68565c85754829d7c55bf941d5",
     "scripts/figures/fig2_inputs.py": "727a39a4a8fe215711470676b598859fb97ad4ec90078463e783ccddba1c396e",
     "scripts/figures/plot_fig1.py": "49677f75bfd4be1e7b3c72b4bbc371b97a0b9ec1052b263116b7e490522c7385",
     "scripts/figures/plot_fig2.py": "c81b797dda7b7e429bc1916bc7f9946795dcfb6d991392a871b4ad9c6b5b546f",
@@ -686,8 +686,8 @@
     "scripts/figures/plot_figS3.py": "dc72fab3a1ebfb6af96860aec98ed2299cff02539054a9c6e2125b3b53fb1fb9",
     "scripts/figures/plot_figS4.py": "a8e9a9a6c16f6e2eaed9a36024c461504fcc68150c16eda6c96bc95b52baa4f6",
     "scripts/figures/plot_figS6.py": "70b8e31886329479e99d7beed710e172ab566800180a20b308c8a4d43bce2e3c",
-    "paper1/compose.py": "b9885d116bd39fed3f8df2194b16878d21280da539c95115a49517c9ff0aaca1",
-    "paper1/verify_values.py": "38e48115f7ae421c36a325b556a7ceff6373f80205d65e72224738394f2094ee"
+    "render/compose.py": "b9885d116bd39fed3f8df2194b16878d21280da539c95115a49517c9ff0aaca1",
+    "render/verify_values.py": "38e48115f7ae421c36a325b556a7ceff6373f80205d65e72224738394f2094ee"
   },
   "land": {
     "ne_50m_land.shp": "140d1419f7ace66bf0ea8ceb068cab544d413170f4e8c48e0a11bde6c978b319",

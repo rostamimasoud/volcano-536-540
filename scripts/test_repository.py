@@ -12,30 +12,30 @@ spec.loader.exec_module(checker)
 class MetadataTests(unittest.TestCase):
     def test_selection_paths(self):
         for name in ("plates/Fig1.pdf", "monochrome/FigS6.pdf"):
-            checker.safe("paper1/" + name)
+            checker.safe("render/" + name)
         for name in ("plates/Fig6.pdf", "plates/FigS7.pdf", "paper.pdf", "plates/D01.pdf", "plates/Fig0.pdf"):
             with self.assertRaises(ValueError):
-                checker.safe("paper1/" + name)
+                checker.safe("render/" + name)
 
     def test_selection_boundaries(self):
         import json
         files = checker.parse_manifest((checker.ROOT / checker.MANIFEST).read_text(encoding="utf-8"))
         meta = {k: json.loads((checker.ROOT / k).read_text(encoding="utf-8"))
-                for k in ("paper1/selection.json", "catalog/figures.json")}
+                for k in ("render/selection.json", "catalog/figures.json")}
         checker.selection(files, meta)
         bad = dict(files)
-        bad["paper1/plates/FigS5.pdf"] = files["figures/FigS5/figure.pdf"]
+        bad["render/plates/FigS5.pdf"] = files["figures/FigS5/figure.pdf"]
         with self.assertRaisesRegex(ValueError, "Selected output"):
             checker.selection(bad, meta)
-        meta["paper1/selection.json"]["vertical_diagnostic"] = "TEMPERATURE"
+        meta["render/selection.json"]["vertical_diagnostic"] = "TEMPERATURE"
         with self.assertRaisesRegex(ValueError, "Selection scope"):
             checker.selection(files, meta)
-        meta["paper1/selection.json"]["vertical_diagnostic"] = "EVA_H_EXTINCTION"
+        meta["render/selection.json"]["vertical_diagnostic"] = "EVA_H_EXTINCTION"
         real_rows = checker.rows
 
         def reversed_years(name):
             result = real_rows(name)
-            if name == "paper1/history.csv":
+            if name == "render/history.csv":
                 next(x for x in result if x["id"] == "E1")["difference_order"] = "540-536"
             return result
 

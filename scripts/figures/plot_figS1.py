@@ -1,7 +1,7 @@
 from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from paper1_figure_tools import *
+from figure_tools import *
 
 D="FigS1_chronology"
 NAMES=["Figure2_Chronology_Registry.csv","Figure2_Event_Object_Registry.csv"]

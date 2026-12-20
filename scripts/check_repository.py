@@ -35,7 +35,7 @@ def safe(name):
         require(re.fullmatch(r'figures/FigS?\d+/figure\.pdf|climate/reference/b4/diagnostic\.pdf|'
                              r'archive/climate/figures/(D0[12357]|S0[1-7]|C[123])\.pdf'
                              r'|archive/redraw_v1/(figures|monochrome)/(D0[12357]|S0[1-7]|C[123]|E1)\.pdf'
-                             r'|paper1/(plates|monochrome)/Fig([1-5]|S[1-6])\.pdf',
+                             r'|render/(plates|monochrome)/Fig([1-5]|S[1-6])\.pdf',
                              name), f"Unexpected PDF {name}")
 
 
@@ -331,7 +331,7 @@ def climate_redraws(files, meta):
 
 def selection(files, meta):
     """Enforce the current gallery and keep presentation and historical material separate."""
-    base = "paper1/"
+    base = "render/"
     keys = "1 2 3 4 5 S1 S2 S3 S4 S5 S6".split()
     letters = "abcde abcd abcdefg abc abc ab abcd abcd abcde abcd abc".split()
     roles = ("OBSERVATIONS CONDITIONAL_INVERSION MODEL_FIELDS PRIMARY_COMPARISON SCENARIO_TEST "
@@ -339,7 +339,7 @@ def selection(files, meta):
              "INDEPENDENT_CONTEXT").split()
     fixed = dict(zip(("Fig" + k for k in keys), zip(letters, roles)))
     record = meta[base + "selection.json"]
-    require(record["keys"] == keys and record["selection"] == "paper1"
+    require(record["keys"] == keys and record["selection"] == "render"
             and [record[k] for k in ("main", "supplement", "archive")] == [5, 6, 16]
             and record["height_levels_hPa"] == [850, 500, 200, 100, 50, 10]
             and record["monthly_pairs_at_pressure"] == "NO_MATCHED_LOCAL_SET"
@@ -350,7 +350,7 @@ def selection(files, meta):
     require(record["display_only"] == "figures/FigS5/figure.pdf"
             and record["display_sha256"] == files[record["display_only"]], "Presentation copy")
     require(record["land"] == meta["catalog/figures.json"]["1"]["land"], "Land cache hashes")
-    for p in ("paper1/compose.py", "paper1/verify_values.py", "scripts/render.py"):
+    for p in ("render/compose.py", "render/verify_values.py", "scripts/render.py"):
         require(p in record["code"], "Registered program " + p)
     for p, h in record["code"].items():
         require(files[p] == h and p.endswith(".py"), "Selected code " + p)

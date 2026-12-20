@@ -15,7 +15,7 @@ def module(path):
     spec.loader.exec_module(mod)
     return mod
 
-S=module(HERE/'paper1_style.py')
+S=module(HERE/'style.py')
 from matplotlib import colors,ticker,patheffects
 from matplotlib.lines import Line2D
 from matplotlib.patches import Rectangle

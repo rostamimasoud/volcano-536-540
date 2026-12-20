@@ -4,7 +4,7 @@ import sys, importlib, argparse, hashlib, json, csv
 ROOT=Path(__file__).resolve().parents[1]
 LIB=ROOT/"scripts"/"figures"
 sys.path.insert(0,str(LIB))
-import paper1_figure_tools as T
+import figure_tools as T
 S=T.S
 
 def rows(p):
