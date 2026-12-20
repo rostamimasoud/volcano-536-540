@@ -1,0 +1,3 @@
+event,chain_importance_ESS,draws_inside_their_strata,draws_as_coded_q02_5,draws_as_coded_q16,draws_as_coded_median,draws_as_coded_q84,draws_as_coded_q97_5,draws_corrected_q02_5,draws_corrected_q16,draws_corrected_median,draws_corrected_q84,draws_corrected_q97_5,chain_corrected_q02_5,chain_corrected_q16,chain_corrected_median,chain_corrected_q84,chain_corrected_q97_5,max_weight_ratio,min_weight_ratio
+536,1011347,True,19.779,21.216,22.933,25.116,27.968,19.554,20.919,22.533,24.505,27.086,19.616,20.935,22.542,24.52,27.151,1.542,0.425
+540,1136752,True,31.476,33.078,34.745,36.478,38.182,31.555,33.158,34.827,36.562,38.264,31.606,33.171,34.835,36.577,38.33,1.144,0.87

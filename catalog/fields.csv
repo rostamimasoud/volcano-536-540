@@ -1,0 +1,1246 @@
+dataset,column,unit_or_type,meaning,empty_cells
+T01,Event,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+T01,Hemisphere,label or source text,Hemisphere,0
+T01,Core,label or source text,Core,0
+T01,Value,kg sulfate km^-2,"Reported estimate, see Unit and evidence type",0
+T01,Uncertainty,kg sulfate km^-2,"Reported estimate, see Unit and evidence type",0
+T01,Unit,label or source text,Unit,0
+T01,Quantitative_Member,label or source text,Quantitative Member,0
+T01,Evidence_Status,label or source text,Evidence Status,0
+T01,Display_Order,index,Display Order,0
+T02,Correction_ID,label or source text,Correction ID,0
+T02,Description,label or source text,Description,0
+T02,Stated_Value,label or source text,Stated Value,0
+T02,Applies_To,label or source text,Applies To,0
+T02,Reproduction_Check,label or source text,Reproduction Check,0
+T02,Implied_Value_From_Central,1,Implied Value From Central,0
+T02,Implied_Value_From_SD,1,Implied Value From SD,0
+T02,Status,label or source text,Status,0
+T02,Allowed_In_Main_Figure,label or source text,Allowed In Main Figure,0
+T02,Primary_Source,label or source text,Primary Source,0
+T02,Locator,label or source text,Locator,0
+T03,branch,label or source text,branch,0
+T03,role,label or source text,role,0
+T03,VSSI_mcmc_archived_median,Tg S,Sulfur mass or indicated statistic in this branch,0
+T03,VSSI_mcmc_q16,Tg S,Sulfur mass or indicated statistic in this branch,0
+T03,VSSI_mcmc_q84,Tg S,Sulfur mass or indicated statistic in this branch,0
+T03,VSSI_mcmc_q02_5,Tg S,Sulfur mass or indicated statistic in this branch,0
+T03,VSSI_mcmc_q97_5,Tg S,Sulfur mass or indicated statistic in this branch,0
+T03,VSSI_quad_as_coded_median,Tg S,Sulfur mass or indicated statistic in this branch,0
+T03,VSSI_quad_as_coded_q16,Tg S,Sulfur mass or indicated statistic in this branch,0
+T03,VSSI_quad_as_coded_q84,Tg S,Sulfur mass or indicated statistic in this branch,0
+T03,VSSI_corrected_median,Tg S,Sulfur mass or indicated statistic in this branch,0
+T03,VSSI_corrected_q16,Tg S,Sulfur mass or indicated statistic in this branch,0
+T03,VSSI_corrected_q84,Tg S,Sulfur mass or indicated statistic in this branch,0
+T03,VSSI_corrected_q02_5,Tg S,Sulfur mass or indicated statistic in this branch,0
+T03,VSSI_corrected_q97_5,Tg S,Sulfur mass or indicated statistic in this branch,0
+T03,R_raw_mcmc_archived_median,1,R raw mcmc archived median,0
+T03,R_raw_quad_as_coded_median,1,R raw quad as coded median,0
+T03,R_raw_corrected_median,1,Raw deposition ratio,0
+T03,R_raw_corrected_q16,1,Raw deposition ratio,0
+T03,R_raw_corrected_q84,1,Raw deposition ratio,0
+T03,R_D_corrected_median,1,Transfer-weighted mass ratio,0
+T03,alpha_D_corrected_median,1,Northern fraction of deposited sulfate,0
+T03,alpha_D_corrected_q16,1,Northern fraction of deposited sulfate,0
+T03,alpha_D_corrected_q84,1,Northern fraction of deposited sulfate,0
+T03,check_quad_as_coded_minus_mcmc_median_TgS,Tg S,Sulfur mass or indicated statistic in this branch,0
+T03,grid_edge_mass_fraction,1,grid edge mass fraction,0
+T04,branch,label or source text,branch,0
+T04,prior_implementation,category,Use corrected for the main analysis and as_coded for comparison,0
+T04,VSSI_TgS_q02_5,Tg S,Sulfur mass or indicated statistic in this branch,0
+T04,VSSI_TgS_q16,Tg S,Sulfur mass or indicated statistic in this branch,0
+T04,VSSI_TgS_median,Tg S,Sulfur mass or indicated statistic in this branch,0
+T04,VSSI_TgS_q84,Tg S,Sulfur mass or indicated statistic in this branch,0
+T04,VSSI_TgS_q97_5,Tg S,Sulfur mass or indicated statistic in this branch,0
+T04,R_raw_q02_5,1,R raw q02 5,0
+T04,R_raw_q16,1,R raw q16,0
+T04,R_raw_median,1,R raw median,0
+T04,R_raw_q84,1,R raw q84,0
+T04,R_raw_q97_5,1,R raw q97 5,0
+T04,R_D_q02_5,1,R D q02 5,0
+T04,R_D_q16,1,R D q16,0
+T04,R_D_median,1,R D median,0
+T04,R_D_q84,1,R D q84,0
+T04,R_D_q97_5,1,R D q97 5,0
+T04,alpha_D_q02_5,1,alpha D q02 5,0
+T04,alpha_D_q16,1,alpha D q16,0
+T04,alpha_D_median,1,alpha D median,0
+T04,alpha_D_q84,1,alpha D q84,0
+T04,alpha_D_q97_5,1,alpha D q97 5,0
+T04,grid_edge_mass_fraction,1,grid edge mass fraction,0
+T05,event,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+T05,draw_index,index,draw index,0
+T05,source_chain_index,index,source chain index,0
+T05,VSSI_TgS,Tg S,Sulfur mass or indicated statistic in this branch,0
+T05,R_raw,1,Raw deposition ratio,0
+T05,weight_as_coded,1,weight as coded,0
+T05,weight_corrected,1,weight corrected,0
+T06,event,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+T06,chain_importance_ESS,count,chain importance ESS,0
+T06,draws_inside_their_strata,label or source text,draws inside their strata,0
+T06,draws_as_coded_q02_5,Tg S,Sulfur mass or indicated statistic in this branch,0
+T06,draws_as_coded_q16,Tg S,Sulfur mass or indicated statistic in this branch,0
+T06,draws_as_coded_median,Tg S,Sulfur mass or indicated statistic in this branch,0
+T06,draws_as_coded_q84,Tg S,Sulfur mass or indicated statistic in this branch,0
+T06,draws_as_coded_q97_5,Tg S,Sulfur mass or indicated statistic in this branch,0
+T06,draws_corrected_q02_5,Tg S,Sulfur mass or indicated statistic in this branch,0
+T06,draws_corrected_q16,Tg S,Sulfur mass or indicated statistic in this branch,0
+T06,draws_corrected_median,Tg S,Sulfur mass or indicated statistic in this branch,0
+T06,draws_corrected_q84,Tg S,Sulfur mass or indicated statistic in this branch,0
+T06,draws_corrected_q97_5,Tg S,Sulfur mass or indicated statistic in this branch,0
+T06,chain_corrected_q02_5,Tg S,Sulfur mass or indicated statistic in this branch,0
+T06,chain_corrected_q16,Tg S,Sulfur mass or indicated statistic in this branch,0
+T06,chain_corrected_median,Tg S,Sulfur mass or indicated statistic in this branch,0
+T06,chain_corrected_q84,Tg S,Sulfur mass or indicated statistic in this branch,0
+T06,chain_corrected_q97_5,Tg S,Sulfur mass or indicated statistic in this branch,0
+T06,max_weight_ratio,1,max weight ratio,0
+T06,min_weight_ratio,1,min weight ratio,0
+T07,scenario_id,identifier,"Event, assigned latitude, pressure and month",0
+T07,event,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+T07,latitude_degN,degrees north,Latitude. Negative values are southern.,0
+T07,pressure_hPa,hPa,Prescribed injection pressure,0
+T07,height_km,km,height km,0
+T07,month_endmember,label or source text,month endmember,0
+T07,box_injection_fractions_1_to_8,1,box injection fractions 1 to 8,0
+T07,tropopause_SH_km,km,tropopause SH km,0
+T07,tropopause_T_km,km,tropopause T km,0
+T07,tropopause_NH_km,km,tropopause NH km,0
+T07,EVA_H_commit,label or source text,EVA H commit,0
+T08,scenario_id,identifier,"Event, assigned latitude, pressure and month",0
+T08,draw_index,index,draw index,0
+T08,VSSI_TgS,Tg S,Sulfur mass or indicated statistic in this branch,0
+T08,I_GLOBAL_AODmonth,AOD month,Domain-specific time integral,0
+T08,I_NHET_AODmonth,AOD month,Domain-specific time integral,0
+T08,I_TROPICS_AODmonth,AOD month,Domain-specific time integral,0
+T08,I_SHET_AODmonth,AOD month,Domain-specific time integral,0
+T08,peak_GLOBAL,1,Maximum SAOD at 550 nm,0
+T08,peak_NHET,1,Maximum SAOD at 550 nm,0
+T08,peak_TROPICS,1,Maximum SAOD at 550 nm,0
+T08,peak_SHET,1,Maximum SAOD at 550 nm,0
+T08,eta_NHET,AOD month per Tg S,Integral per injected sulfur mass,0
+T08,eta_SHET,AOD month per Tg S,Integral per injected sulfur mass,0
+T08,hemispheric_asymmetry_index,1,hemispheric asymmetry index,0
+T09,check,label or source text,check,0
+T09,max_abs_difference_vs_production_table,metric-specific,Absolute difference. Use the units of the named metric.,0
+T10,scenario_id,identifier,"Event, assigned latitude, pressure and month",0
+T10,event,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+T10,draw_weights,category,Use corrected for the main analysis and as_coded for comparison,0
+T10,metric,identifier,Select the quantity before interpreting quantile units,0
+T10,q05,see metric,Percentile or median using the indicated weights,0
+T10,q16,see metric,Percentile or median using the indicated weights,0
+T10,median,see metric,Percentile or median using the indicated weights,0
+T10,q84,see metric,Percentile or median using the indicated weights,0
+T10,q95,see metric,Percentile or median using the indicated weights,0
+T11,scenario_536,identifier,"Event, assigned latitude, pressure and month",0
+T11,reference_540,identifier,"Event, assigned latitude, pressure and month",0
+T11,draw_weights,category,Use corrected for the main analysis and as_coded for comparison,0
+T11,metric,identifier,Select the quantity before interpreting quantile units,0
+T11,ratio_of_medians,1,ratio of medians,0
+P02,event,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+P02,label,label or source text,label,0
+P02,role,label or source text,role,0
+P02,median_TgS,Tg S,Sulfur mass or indicated statistic in this branch,0
+P02,q16,Tg S,"Catalogue q16 and q84 are centre ±1 SD, outer endpoints absent",0
+P02,q84,Tg S,"Catalogue q16 and q84 are centre ±1 SD, outer endpoints absent",0
+P02,q02_5,Tg S,"Catalogue q16 and q84 are centre ±1 SD, outer endpoints absent",2
+P02,q97_5,Tg S,"Catalogue q16 and q84 are centre ±1 SD, outer endpoints absent",2
+P03,R_raw \ VSSI_TgS,ratio,Raw deposition ratio on row axis,0
+P03,16.0111,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,16.0758,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,16.1408,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,16.2060,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,16.2715,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,16.3373,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,16.4033,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,16.4696,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,16.5362,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,16.6030,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,16.6702,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,16.7375,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,16.8052,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,16.8731,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,16.9413,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,17.0098,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,17.0786,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,17.1476,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,17.2169,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,17.2865,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,17.3564,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,17.4265,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,17.4970,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,17.5677,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,17.6387,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,17.7100,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,17.7816,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,17.8535,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,17.9256,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,17.9981,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,18.0708,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,18.1439,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,18.2172,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,18.2908,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,18.3648,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,18.4390,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,18.5135,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,18.5884,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,18.6635,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,18.7390,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,18.8147,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,18.8907,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,18.9671,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,19.0438,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,19.1207,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,19.1980,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,19.2756,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,19.3536,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,19.4318,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,19.5103,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,19.5892,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,19.6684,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,19.7479,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,19.8277,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,19.9078,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,19.9883,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,20.0691,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,20.1502,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,20.2317,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,20.3135,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,20.3956,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,20.4780,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,20.5608,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,20.6439,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,20.7273,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,20.8111,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,20.8952,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,20.9797,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,21.0645,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,21.1496,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,21.2351,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,21.3210,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,21.4071,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,21.4937,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,21.5806,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,21.6678,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,21.7554,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,21.8433,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,21.9316,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,22.0202,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,22.1093,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,22.1986,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,22.2883,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,22.3784,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,22.4689,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,22.5597,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,22.6509,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,22.7425,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,22.8344,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,22.9267,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,23.0194,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,23.1124,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,23.2058,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,23.2996,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,23.3938,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,23.4884,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,23.5833,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,23.6786,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,23.7743,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,23.8704,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,23.9669,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,24.0638,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,24.1611,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,24.2587,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,24.3568,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,24.4552,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,24.5541,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,24.6533,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,24.7530,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,24.8531,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,24.9535,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,25.0544,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,25.1556,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,25.2573,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,25.3594,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,25.4619,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,25.5648,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,25.6682,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,25.7719,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,25.8761,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,25.9807,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,26.0857,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,26.1912,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,26.2970,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,26.4033,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,26.5100,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,26.6172,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,26.7248,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,26.8328,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,26.9413,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,27.0502,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,27.1595,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,27.2693,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,27.3795,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,27.4902,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,27.6013,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,27.7129,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,27.8249,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,27.9374,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,28.0503,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,28.1637,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,28.2775,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,28.3918,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,28.5066,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,28.6218,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,28.7375,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,28.8537,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,28.9703,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,29.0874,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,29.2050,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,29.3230,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,29.4415,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,29.5605,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,29.6800,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,29.8000,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,29.9204,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,30.0414,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,30.1628,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,30.2847,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,30.4072,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,30.5301,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,30.6535,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,30.7774,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,30.9018,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,31.0267,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,31.1521,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,31.2780,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,31.4044,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,31.5314,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,31.6588,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,31.7868,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P03,31.9153,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,R_raw \ VSSI_TgS,ratio,Raw deposition ratio on row axis,0
+P04,29.0288,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,29.1461,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,29.2639,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,29.3822,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,29.5010,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,29.6202,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,29.7399,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,29.8602,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,29.9809,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,30.1020,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,30.2237,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,30.3459,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,30.4685,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,30.5917,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,30.7154,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,30.8395,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,30.9642,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,31.0893,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,31.2150,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,31.3412,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,31.4679,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,31.5950,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,31.7228,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,31.8510,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,31.9797,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,32.1090,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,32.2388,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,32.3691,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,32.4999,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,32.6313,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,32.7632,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,32.8956,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,33.0286,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,33.1621,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,33.2961,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,33.4307,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,33.5659,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,33.7015,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,33.8378,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,33.9745,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,34.1119,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,34.2498,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,34.3882,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,34.5272,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,34.6668,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,34.8069,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,34.9476,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,35.0888,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,35.2307,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,35.3731,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,35.5161,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,35.6596,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,35.8038,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,35.9485,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,36.0938,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,36.2397,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,36.3862,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,36.5332,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,36.6809,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,36.8292,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,36.9780,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,37.1275,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,37.2776,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,37.4283,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,37.5796,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,37.7315,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,37.8840,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,38.0371,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,38.1908,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,38.3452,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,38.5002,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,38.6558,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,38.8121,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,38.9690,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,39.1265,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,39.2846,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,39.4434,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,39.6029,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,39.7629,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,39.9237,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,40.0850,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,40.2471,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,40.4098,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,40.5731,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,40.7371,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P04,40.9018,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P05,branch,label or source text,branch,0
+P05,prior_implementation,category,Use corrected for the main analysis and as_coded for comparison,0
+P05,density_level_68pct,density per ln R per ln V,Threshold for the specified enclosed mass,0
+P05,density_level_95pct,density per ln R per ln V,Threshold for the specified enclosed mass,0
+P06,VSSI_TgS,Tg S,Sulfur mass or indicated statistic in this branch,0
+P06,prior_intended,per Tg S,"Natural-coordinate density, variant as named",0
+P06,prior_as_coded,per Tg S,"Natural-coordinate density, variant as named",0
+P06,536_RAW_TF2_mcmc_archived,per Tg S,"Natural-coordinate density, variant as named",0
+P06,536_RAW_TF2_quadrature_as_coded,per Tg S,"Natural-coordinate density, variant as named",0
+P06,536_RAW_TF2_quadrature_corrected,per Tg S,"Natural-coordinate density, variant as named",0
+P06,540_TF1_mcmc_archived,per Tg S,"Natural-coordinate density, variant as named",0
+P06,540_TF1_quadrature_as_coded,per Tg S,"Natural-coordinate density, variant as named",0
+P06,540_TF1_quadrature_corrected,per Tg S,"Natural-coordinate density, variant as named",0
+P07,scenario_id,identifier,"Event, assigned latitude, pressure and month",0
+P07,event,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+P07,draw_weights,category,Use corrected for the main analysis and as_coded for comparison,0
+P07,metric,identifier,Select the quantity before interpreting quantile units,0
+P07,q05,see metric,Percentile or median using the indicated weights,0
+P07,q16,see metric,Percentile or median using the indicated weights,0
+P07,median,see metric,Percentile or median using the indicated weights,0
+P07,q84,see metric,Percentile or median using the indicated weights,0
+P07,q95,see metric,Percentile or median using the indicated weights,0
+P08,scenario_id,identifier,"Event, assigned latitude, pressure and month",0
+P08,draw_index,index,draw index,0
+P08,VSSI_TgS,Tg S,Sulfur mass or indicated statistic in this branch,0
+P08,I_GLOBAL,AOD month,Domain-specific time integral,0
+P08,I_NHET,AOD month,Domain-specific time integral,0
+P08,I_SHET,AOD month,Domain-specific time integral,0
+P08,eta_NHET,AOD month per Tg S,Integral per injected sulfur mass,0
+P08,eta_GLOBAL,AOD month per Tg S,Integral per injected sulfur mass,0
+P08,A_H,1,A H,0
+P08,weight_corrected,1,weight corrected,0
+P09,latitude_deg_north,degrees north,Latitude. Negative values are southern.,0
+P09,m0,1,Optical depth at the numbered archived month,0
+P09,m1,1,Optical depth at the numbered archived month,0
+P09,m2,1,Optical depth at the numbered archived month,0
+P09,m3,1,Optical depth at the numbered archived month,0
+P09,m4,1,Optical depth at the numbered archived month,0
+P09,m5,1,Optical depth at the numbered archived month,0
+P09,m6,1,Optical depth at the numbered archived month,0
+P09,m7,1,Optical depth at the numbered archived month,0
+P09,m8,1,Optical depth at the numbered archived month,0
+P09,m9,1,Optical depth at the numbered archived month,0
+P09,m10,1,Optical depth at the numbered archived month,0
+P09,m11,1,Optical depth at the numbered archived month,0
+P09,m12,1,Optical depth at the numbered archived month,0
+P09,m13,1,Optical depth at the numbered archived month,0
+P09,m14,1,Optical depth at the numbered archived month,0
+P09,m15,1,Optical depth at the numbered archived month,0
+P09,m16,1,Optical depth at the numbered archived month,0
+P09,m17,1,Optical depth at the numbered archived month,0
+P09,m18,1,Optical depth at the numbered archived month,0
+P09,m19,1,Optical depth at the numbered archived month,0
+P09,m20,1,Optical depth at the numbered archived month,0
+P09,m21,1,Optical depth at the numbered archived month,0
+P09,m22,1,Optical depth at the numbered archived month,0
+P09,m23,1,Optical depth at the numbered archived month,0
+P09,m24,1,Optical depth at the numbered archived month,0
+P09,m25,1,Optical depth at the numbered archived month,0
+P09,m26,1,Optical depth at the numbered archived month,0
+P09,m27,1,Optical depth at the numbered archived month,0
+P09,m28,1,Optical depth at the numbered archived month,0
+P09,m29,1,Optical depth at the numbered archived month,0
+P09,m30,1,Optical depth at the numbered archived month,0
+P09,m31,1,Optical depth at the numbered archived month,0
+P09,m32,1,Optical depth at the numbered archived month,0
+P09,m33,1,Optical depth at the numbered archived month,0
+P09,m34,1,Optical depth at the numbered archived month,0
+P09,m35,1,Optical depth at the numbered archived month,0
+P09,m36,1,Optical depth at the numbered archived month,0
+P10,latitude_deg_north,degrees north,Latitude. Negative values are southern.,0
+P10,m0,1,Optical depth at the numbered archived month,0
+P10,m1,1,Optical depth at the numbered archived month,0
+P10,m2,1,Optical depth at the numbered archived month,0
+P10,m3,1,Optical depth at the numbered archived month,0
+P10,m4,1,Optical depth at the numbered archived month,0
+P10,m5,1,Optical depth at the numbered archived month,0
+P10,m6,1,Optical depth at the numbered archived month,0
+P10,m7,1,Optical depth at the numbered archived month,0
+P10,m8,1,Optical depth at the numbered archived month,0
+P10,m9,1,Optical depth at the numbered archived month,0
+P10,m10,1,Optical depth at the numbered archived month,0
+P10,m11,1,Optical depth at the numbered archived month,0
+P10,m12,1,Optical depth at the numbered archived month,0
+P10,m13,1,Optical depth at the numbered archived month,0
+P10,m14,1,Optical depth at the numbered archived month,0
+P10,m15,1,Optical depth at the numbered archived month,0
+P10,m16,1,Optical depth at the numbered archived month,0
+P10,m17,1,Optical depth at the numbered archived month,0
+P10,m18,1,Optical depth at the numbered archived month,0
+P10,m19,1,Optical depth at the numbered archived month,0
+P10,m20,1,Optical depth at the numbered archived month,0
+P10,m21,1,Optical depth at the numbered archived month,0
+P10,m22,1,Optical depth at the numbered archived month,0
+P10,m23,1,Optical depth at the numbered archived month,0
+P10,m24,1,Optical depth at the numbered archived month,0
+P10,m25,1,Optical depth at the numbered archived month,0
+P10,m26,1,Optical depth at the numbered archived month,0
+P10,m27,1,Optical depth at the numbered archived month,0
+P10,m28,1,Optical depth at the numbered archived month,0
+P10,m29,1,Optical depth at the numbered archived month,0
+P10,m30,1,Optical depth at the numbered archived month,0
+P10,m31,1,Optical depth at the numbered archived month,0
+P10,m32,1,Optical depth at the numbered archived month,0
+P10,m33,1,Optical depth at the numbered archived month,0
+P10,m34,1,Optical depth at the numbered archived month,0
+P10,m35,1,Optical depth at the numbered archived month,0
+P10,m36,1,Optical depth at the numbered archived month,0
+P11,month_node,months,Archived time since node zero,0
+P11,region,label or source text,region,0
+P11,q05,1,Percentile or median using the indicated weights,0
+P11,median,1,Percentile or median using the indicated weights,0
+P11,q95,1,Percentile or median using the indicated weights,0
+P12,month_node,months,Archived time since node zero,0
+P12,region,label or source text,region,0
+P12,q05,1,Percentile or median using the indicated weights,0
+P12,median,1,Percentile or median using the indicated weights,0
+P12,q95,1,Percentile or median using the indicated weights,0
+P13,altitude_km,km,Vertical grid level,0
+P13,lat-87.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-82.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-77.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-72.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-67.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-62.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-57.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-52.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-47.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-42.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-37.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-32.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-27.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-22.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-17.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-12.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-7.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat-2.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+2.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+7.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+12.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+17.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+22.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+27.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+32.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+37.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+42.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+47.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+52.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+57.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+62.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+67.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+72.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+77.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+82.5,km^-1,Extinction at 550 nm by latitude,0
+P13,lat+87.5,km^-1,Extinction at 550 nm by latitude,0
+P14,altitude_km,km,Vertical grid level,0
+P14,lat-87.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-82.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-77.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-72.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-67.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-62.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-57.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-52.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-47.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-42.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-37.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-32.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-27.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-22.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-17.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-12.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-7.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat-2.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+2.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+7.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+12.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+17.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+22.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+27.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+32.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+37.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+42.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+47.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+52.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+57.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+62.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+67.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+72.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+77.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+82.5,km^-1,Extinction at 550 nm by latitude,0
+P14,lat+87.5,km^-1,Extinction at 550 nm by latitude,0
+P15,event,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+P15,month_node,months,Archived time since node zero,0
+P15,global_extinction_weighted_altitude_km,km,global extinction weighted altitude km,0
+P16,scenario_id,identifier,"Event, assigned latitude, pressure and month",0
+P16,event,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+P16,draw_weights,category,Use corrected for the main analysis and as_coded for comparison,0
+P16,metric,identifier,Select the quantity before interpreting quantile units,0
+P16,q05,see metric,Percentile or median using the indicated weights,0
+P16,q16,see metric,Percentile or median using the indicated weights,0
+P16,median,see metric,Percentile or median using the indicated weights,0
+P16,q84,see metric,Percentile or median using the indicated weights,0
+P16,q95,see metric,Percentile or median using the indicated weights,0
+P18,site,label or source text,site,0
+P18,lat,degrees north,Latitude. Negative values are southern.,0
+P18,lon,degrees east,Longitude. Negative values are western.,0
+P18,region,label or source text,region,0
+P18,event_536,kg sulfate km^-2,Site value with uncertainty or N/A for absent event flux,0
+P18,event_540,kg sulfate km^-2,Site value with uncertainty or N/A for absent event flux,0
+P18,role_536,label or source text,role 536,0
+P18,role_540,label or source text,role 540,0
+P18,coordinate_source,label or source text,coordinate source,0
+P18,confidence,label or source text,confidence,0
+P18,notes,label or source text,notes,0
+P19,Event,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+P19,Evidence_Type,label or source text,Evidence Type,0
+P19,Quantity,label or source text,Quantity,0
+P19,Value,fraction or qualitative text,Deposited sulfate fraction for the two 536 records. The 540 row is a qualitative pattern only.,0
+P19,Uncertainty,fraction,Only eligible 536 fractions use numeric site fractions and 1 SD. Read Quantity and Unit on every row.,1
+P19,Unit,label or source text,Unit,0
+P19,Evidence_Status,label or source text,Evidence Status,0
+P19,MainFigure_Eligible,label or source text,MainFigure Eligible,0
+P19,Display_Text,label or source text,Display Text,0
+P20,Event,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+P20,Evidence,label or source text,Evidence,0
+P20,Quantitative_or_Qualitative,label or source text,Quantitative or Qualitative,0
+P20,Value_or_Statement,label or source text,Value or Statement,0
+P20,Source,label or source text,Source,0
+P22,R_raw,1,Raw deposition ratio,0
+P22,prior_intended,per unit ratio,"Natural-coordinate density, variant as named",0
+P22,prior_as_coded,per unit ratio,"Natural-coordinate density, variant as named",0
+P23,R_raw \ VSSI_TgS,ratio,Raw deposition ratio on row axis,0
+P23,16.0111,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,16.0758,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,16.1408,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,16.2060,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,16.2715,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,16.3373,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,16.4033,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,16.4696,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,16.5362,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,16.6030,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,16.6702,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,16.7375,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,16.8052,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,16.8731,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,16.9413,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,17.0098,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,17.0786,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,17.1476,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,17.2169,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,17.2865,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,17.3564,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,17.4265,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,17.4970,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,17.5677,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,17.6387,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,17.7100,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,17.7816,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,17.8535,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,17.9256,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,17.9981,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,18.0708,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,18.1439,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,18.2172,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,18.2908,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,18.3648,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,18.4390,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,18.5135,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,18.5884,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,18.6635,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,18.7390,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,18.8147,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,18.8907,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,18.9671,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,19.0438,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,19.1207,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,19.1980,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,19.2756,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,19.3536,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,19.4318,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,19.5103,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,19.5892,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,19.6684,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,19.7479,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,19.8277,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,19.9078,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,19.9883,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,20.0691,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,20.1502,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,20.2317,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,20.3135,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,20.3956,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,20.4780,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,20.5608,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,20.6439,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,20.7273,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,20.8111,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,20.8952,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,20.9797,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,21.0645,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,21.1496,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,21.2351,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,21.3210,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,21.4071,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,21.4937,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,21.5806,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,21.6678,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,21.7554,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,21.8433,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,21.9316,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,22.0202,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,22.1093,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,22.1986,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,22.2883,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,22.3784,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,22.4689,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,22.5597,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,22.6509,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,22.7425,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,22.8344,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,22.9267,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,23.0194,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,23.1124,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,23.2058,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,23.2996,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,23.3938,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,23.4884,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,23.5833,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,23.6786,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,23.7743,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,23.8704,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,23.9669,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,24.0638,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,24.1611,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,24.2587,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,24.3568,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,24.4552,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,24.5541,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,24.6533,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,24.7530,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,24.8531,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,24.9535,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,25.0544,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,25.1556,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,25.2573,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,25.3594,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,25.4619,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,25.5648,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,25.6682,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,25.7719,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,25.8761,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,25.9807,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,26.0857,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,26.1912,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,26.2970,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,26.4033,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,26.5100,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,26.6172,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,26.7248,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,26.8328,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,26.9413,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,27.0502,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,27.1595,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,27.2693,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,27.3795,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,27.4902,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,27.6013,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,27.7129,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,27.8249,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,27.9374,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,28.0503,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,28.1637,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,28.2775,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,28.3918,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,28.5066,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,28.6218,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,28.7375,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,28.8537,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,28.9703,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,29.0874,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,29.2050,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,29.3230,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,29.4415,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,29.5605,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,29.6800,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,29.8000,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,29.9204,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,30.0414,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,30.1628,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,30.2847,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,30.4072,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,30.5301,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,30.6535,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,30.7774,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,30.9018,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,31.0267,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,31.1521,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,31.2780,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,31.4044,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,31.5314,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,31.6588,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,31.7868,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P23,31.9153,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,R_raw \ VSSI_TgS,ratio,Raw deposition ratio on row axis,0
+P24,29.0288,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,29.1461,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,29.2639,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,29.3822,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,29.5010,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,29.6202,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,29.7399,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,29.8602,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,29.9809,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,30.1020,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,30.2237,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,30.3459,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,30.4685,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,30.5917,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,30.7154,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,30.8395,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,30.9642,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,31.0893,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,31.2150,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,31.3412,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,31.4679,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,31.5950,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,31.7228,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,31.8510,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,31.9797,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,32.1090,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,32.2388,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,32.3691,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,32.4999,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,32.6313,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,32.7632,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,32.8956,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,33.0286,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,33.1621,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,33.2961,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,33.4307,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,33.5659,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,33.7015,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,33.8378,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,33.9745,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,34.1119,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,34.2498,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,34.3882,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,34.5272,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,34.6668,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,34.8069,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,34.9476,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,35.0888,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,35.2307,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,35.3731,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,35.5161,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,35.6596,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,35.8038,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,35.9485,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,36.0938,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,36.2397,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,36.3862,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,36.5332,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,36.6809,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,36.8292,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,36.9780,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,37.1275,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,37.2776,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,37.4283,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,37.5796,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,37.7315,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,37.8840,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,38.0371,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,38.1908,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,38.3452,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,38.5002,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,38.6558,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,38.8121,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,38.9690,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,39.1265,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,39.2846,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,39.4434,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,39.6029,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,39.7629,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,39.9237,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,40.0850,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,40.2471,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,40.4098,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,40.5731,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,40.7371,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P24,40.9018,density per ln R per ln V,Column label is injected sulfur in Tg S. Cell is joint posterior density.,0
+P26,latitude_deg_north,degrees north,Latitude. Negative values are southern.,0
+P26,m0,1,Optical depth at the numbered archived month,0
+P26,m1,1,Optical depth at the numbered archived month,0
+P26,m2,1,Optical depth at the numbered archived month,0
+P26,m3,1,Optical depth at the numbered archived month,0
+P26,m4,1,Optical depth at the numbered archived month,0
+P26,m5,1,Optical depth at the numbered archived month,0
+P26,m6,1,Optical depth at the numbered archived month,0
+P26,m7,1,Optical depth at the numbered archived month,0
+P26,m8,1,Optical depth at the numbered archived month,0
+P26,m9,1,Optical depth at the numbered archived month,0
+P26,m10,1,Optical depth at the numbered archived month,0
+P26,m11,1,Optical depth at the numbered archived month,0
+P26,m12,1,Optical depth at the numbered archived month,0
+P26,m13,1,Optical depth at the numbered archived month,0
+P26,m14,1,Optical depth at the numbered archived month,0
+P26,m15,1,Optical depth at the numbered archived month,0
+P26,m16,1,Optical depth at the numbered archived month,0
+P26,m17,1,Optical depth at the numbered archived month,0
+P26,m18,1,Optical depth at the numbered archived month,0
+P26,m19,1,Optical depth at the numbered archived month,0
+P26,m20,1,Optical depth at the numbered archived month,0
+P26,m21,1,Optical depth at the numbered archived month,0
+P26,m22,1,Optical depth at the numbered archived month,0
+P26,m23,1,Optical depth at the numbered archived month,0
+P26,m24,1,Optical depth at the numbered archived month,0
+P26,m25,1,Optical depth at the numbered archived month,0
+P26,m26,1,Optical depth at the numbered archived month,0
+P26,m27,1,Optical depth at the numbered archived month,0
+P26,m28,1,Optical depth at the numbered archived month,0
+P26,m29,1,Optical depth at the numbered archived month,0
+P26,m30,1,Optical depth at the numbered archived month,0
+P26,m31,1,Optical depth at the numbered archived month,0
+P26,m32,1,Optical depth at the numbered archived month,0
+P26,m33,1,Optical depth at the numbered archived month,0
+P26,m34,1,Optical depth at the numbered archived month,0
+P26,m35,1,Optical depth at the numbered archived month,0
+P26,m36,1,Optical depth at the numbered archived month,0
+P27,latitude_deg_north,degrees north,Latitude. Negative values are southern.,0
+P27,m0,1,Optical depth at the numbered archived month,0
+P27,m1,1,Optical depth at the numbered archived month,0
+P27,m2,1,Optical depth at the numbered archived month,0
+P27,m3,1,Optical depth at the numbered archived month,0
+P27,m4,1,Optical depth at the numbered archived month,0
+P27,m5,1,Optical depth at the numbered archived month,0
+P27,m6,1,Optical depth at the numbered archived month,0
+P27,m7,1,Optical depth at the numbered archived month,0
+P27,m8,1,Optical depth at the numbered archived month,0
+P27,m9,1,Optical depth at the numbered archived month,0
+P27,m10,1,Optical depth at the numbered archived month,0
+P27,m11,1,Optical depth at the numbered archived month,0
+P27,m12,1,Optical depth at the numbered archived month,0
+P27,m13,1,Optical depth at the numbered archived month,0
+P27,m14,1,Optical depth at the numbered archived month,0
+P27,m15,1,Optical depth at the numbered archived month,0
+P27,m16,1,Optical depth at the numbered archived month,0
+P27,m17,1,Optical depth at the numbered archived month,0
+P27,m18,1,Optical depth at the numbered archived month,0
+P27,m19,1,Optical depth at the numbered archived month,0
+P27,m20,1,Optical depth at the numbered archived month,0
+P27,m21,1,Optical depth at the numbered archived month,0
+P27,m22,1,Optical depth at the numbered archived month,0
+P27,m23,1,Optical depth at the numbered archived month,0
+P27,m24,1,Optical depth at the numbered archived month,0
+P27,m25,1,Optical depth at the numbered archived month,0
+P27,m26,1,Optical depth at the numbered archived month,0
+P27,m27,1,Optical depth at the numbered archived month,0
+P27,m28,1,Optical depth at the numbered archived month,0
+P27,m29,1,Optical depth at the numbered archived month,0
+P27,m30,1,Optical depth at the numbered archived month,0
+P27,m31,1,Optical depth at the numbered archived month,0
+P27,m32,1,Optical depth at the numbered archived month,0
+P27,m33,1,Optical depth at the numbered archived month,0
+P27,m34,1,Optical depth at the numbered archived month,0
+P27,m35,1,Optical depth at the numbered archived month,0
+P27,m36,1,Optical depth at the numbered archived month,0
+P28,latitude_deg_north,degrees north,Latitude. Negative values are southern.,0
+P28,m0,1,Optical depth at the numbered archived month,0
+P28,m1,1,Optical depth at the numbered archived month,0
+P28,m2,1,Optical depth at the numbered archived month,0
+P28,m3,1,Optical depth at the numbered archived month,0
+P28,m4,1,Optical depth at the numbered archived month,0
+P28,m5,1,Optical depth at the numbered archived month,0
+P28,m6,1,Optical depth at the numbered archived month,0
+P28,m7,1,Optical depth at the numbered archived month,0
+P28,m8,1,Optical depth at the numbered archived month,0
+P28,m9,1,Optical depth at the numbered archived month,0
+P28,m10,1,Optical depth at the numbered archived month,0
+P28,m11,1,Optical depth at the numbered archived month,0
+P28,m12,1,Optical depth at the numbered archived month,0
+P28,m13,1,Optical depth at the numbered archived month,0
+P28,m14,1,Optical depth at the numbered archived month,0
+P28,m15,1,Optical depth at the numbered archived month,0
+P28,m16,1,Optical depth at the numbered archived month,0
+P28,m17,1,Optical depth at the numbered archived month,0
+P28,m18,1,Optical depth at the numbered archived month,0
+P28,m19,1,Optical depth at the numbered archived month,0
+P28,m20,1,Optical depth at the numbered archived month,0
+P28,m21,1,Optical depth at the numbered archived month,0
+P28,m22,1,Optical depth at the numbered archived month,0
+P28,m23,1,Optical depth at the numbered archived month,0
+P28,m24,1,Optical depth at the numbered archived month,0
+P28,m25,1,Optical depth at the numbered archived month,0
+P28,m26,1,Optical depth at the numbered archived month,0
+P28,m27,1,Optical depth at the numbered archived month,0
+P28,m28,1,Optical depth at the numbered archived month,0
+P28,m29,1,Optical depth at the numbered archived month,0
+P28,m30,1,Optical depth at the numbered archived month,0
+P28,m31,1,Optical depth at the numbered archived month,0
+P28,m32,1,Optical depth at the numbered archived month,0
+P28,m33,1,Optical depth at the numbered archived month,0
+P28,m34,1,Optical depth at the numbered archived month,0
+P28,m35,1,Optical depth at the numbered archived month,0
+P28,m36,1,Optical depth at the numbered archived month,0
+P29,latitude_deg_north,degrees north,Latitude. Negative values are southern.,0
+P29,m0,1,Optical depth at the numbered archived month,0
+P29,m1,1,Optical depth at the numbered archived month,0
+P29,m2,1,Optical depth at the numbered archived month,0
+P29,m3,1,Optical depth at the numbered archived month,0
+P29,m4,1,Optical depth at the numbered archived month,0
+P29,m5,1,Optical depth at the numbered archived month,0
+P29,m6,1,Optical depth at the numbered archived month,0
+P29,m7,1,Optical depth at the numbered archived month,0
+P29,m8,1,Optical depth at the numbered archived month,0
+P29,m9,1,Optical depth at the numbered archived month,0
+P29,m10,1,Optical depth at the numbered archived month,0
+P29,m11,1,Optical depth at the numbered archived month,0
+P29,m12,1,Optical depth at the numbered archived month,0
+P29,m13,1,Optical depth at the numbered archived month,0
+P29,m14,1,Optical depth at the numbered archived month,0
+P29,m15,1,Optical depth at the numbered archived month,0
+P29,m16,1,Optical depth at the numbered archived month,0
+P29,m17,1,Optical depth at the numbered archived month,0
+P29,m18,1,Optical depth at the numbered archived month,0
+P29,m19,1,Optical depth at the numbered archived month,0
+P29,m20,1,Optical depth at the numbered archived month,0
+P29,m21,1,Optical depth at the numbered archived month,0
+P29,m22,1,Optical depth at the numbered archived month,0
+P29,m23,1,Optical depth at the numbered archived month,0
+P29,m24,1,Optical depth at the numbered archived month,0
+P29,m25,1,Optical depth at the numbered archived month,0
+P29,m26,1,Optical depth at the numbered archived month,0
+P29,m27,1,Optical depth at the numbered archived month,0
+P29,m28,1,Optical depth at the numbered archived month,0
+P29,m29,1,Optical depth at the numbered archived month,0
+P29,m30,1,Optical depth at the numbered archived month,0
+P29,m31,1,Optical depth at the numbered archived month,0
+P29,m32,1,Optical depth at the numbered archived month,0
+P29,m33,1,Optical depth at the numbered archived month,0
+P29,m34,1,Optical depth at the numbered archived month,0
+P29,m35,1,Optical depth at the numbered archived month,0
+P29,m36,1,Optical depth at the numbered archived month,0
+P30,latitude_deg_north,degrees north,Latitude. Negative values are southern.,0
+P30,m0,1,Optical depth at the numbered archived month,0
+P30,m1,1,Optical depth at the numbered archived month,0
+P30,m2,1,Optical depth at the numbered archived month,0
+P30,m3,1,Optical depth at the numbered archived month,0
+P30,m4,1,Optical depth at the numbered archived month,0
+P30,m5,1,Optical depth at the numbered archived month,0
+P30,m6,1,Optical depth at the numbered archived month,0
+P30,m7,1,Optical depth at the numbered archived month,0
+P30,m8,1,Optical depth at the numbered archived month,0
+P30,m9,1,Optical depth at the numbered archived month,0
+P30,m10,1,Optical depth at the numbered archived month,0
+P30,m11,1,Optical depth at the numbered archived month,0
+P30,m12,1,Optical depth at the numbered archived month,0
+P30,m13,1,Optical depth at the numbered archived month,0
+P30,m14,1,Optical depth at the numbered archived month,0
+P30,m15,1,Optical depth at the numbered archived month,0
+P30,m16,1,Optical depth at the numbered archived month,0
+P30,m17,1,Optical depth at the numbered archived month,0
+P30,m18,1,Optical depth at the numbered archived month,0
+P30,m19,1,Optical depth at the numbered archived month,0
+P30,m20,1,Optical depth at the numbered archived month,0
+P30,m21,1,Optical depth at the numbered archived month,0
+P30,m22,1,Optical depth at the numbered archived month,0
+P30,m23,1,Optical depth at the numbered archived month,0
+P30,m24,1,Optical depth at the numbered archived month,0
+P30,m25,1,Optical depth at the numbered archived month,0
+P30,m26,1,Optical depth at the numbered archived month,0
+P30,m27,1,Optical depth at the numbered archived month,0
+P30,m28,1,Optical depth at the numbered archived month,0
+P30,m29,1,Optical depth at the numbered archived month,0
+P30,m30,1,Optical depth at the numbered archived month,0
+P30,m31,1,Optical depth at the numbered archived month,0
+P30,m32,1,Optical depth at the numbered archived month,0
+P30,m33,1,Optical depth at the numbered archived month,0
+P30,m34,1,Optical depth at the numbered archived month,0
+P30,m35,1,Optical depth at the numbered archived month,0
+P30,m36,1,Optical depth at the numbered archived month,0
+P31,latitude_deg_north,degrees north,Latitude. Negative values are southern.,0
+P31,m0,1,Optical depth at the numbered archived month,0
+P31,m1,1,Optical depth at the numbered archived month,0
+P31,m2,1,Optical depth at the numbered archived month,0
+P31,m3,1,Optical depth at the numbered archived month,0
+P31,m4,1,Optical depth at the numbered archived month,0
+P31,m5,1,Optical depth at the numbered archived month,0
+P31,m6,1,Optical depth at the numbered archived month,0
+P31,m7,1,Optical depth at the numbered archived month,0
+P31,m8,1,Optical depth at the numbered archived month,0
+P31,m9,1,Optical depth at the numbered archived month,0
+P31,m10,1,Optical depth at the numbered archived month,0
+P31,m11,1,Optical depth at the numbered archived month,0
+P31,m12,1,Optical depth at the numbered archived month,0
+P31,m13,1,Optical depth at the numbered archived month,0
+P31,m14,1,Optical depth at the numbered archived month,0
+P31,m15,1,Optical depth at the numbered archived month,0
+P31,m16,1,Optical depth at the numbered archived month,0
+P31,m17,1,Optical depth at the numbered archived month,0
+P31,m18,1,Optical depth at the numbered archived month,0
+P31,m19,1,Optical depth at the numbered archived month,0
+P31,m20,1,Optical depth at the numbered archived month,0
+P31,m21,1,Optical depth at the numbered archived month,0
+P31,m22,1,Optical depth at the numbered archived month,0
+P31,m23,1,Optical depth at the numbered archived month,0
+P31,m24,1,Optical depth at the numbered archived month,0
+P31,m25,1,Optical depth at the numbered archived month,0
+P31,m26,1,Optical depth at the numbered archived month,0
+P31,m27,1,Optical depth at the numbered archived month,0
+P31,m28,1,Optical depth at the numbered archived month,0
+P31,m29,1,Optical depth at the numbered archived month,0
+P31,m30,1,Optical depth at the numbered archived month,0
+P31,m31,1,Optical depth at the numbered archived month,0
+P31,m32,1,Optical depth at the numbered archived month,0
+P31,m33,1,Optical depth at the numbered archived month,0
+P31,m34,1,Optical depth at the numbered archived month,0
+P31,m35,1,Optical depth at the numbered archived month,0
+P31,m36,1,Optical depth at the numbered archived month,0
+P32,scenario_id,identifier,"Event, assigned latitude, pressure and month",0
+P32,event,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+P32,draw_weights,category,Use corrected for the main analysis and as_coded for comparison,0
+P32,metric,identifier,Select the quantity before interpreting quantile units,0
+P32,q05,see metric,Percentile or median using the indicated weights,0
+P32,q16,see metric,Percentile or median using the indicated weights,0
+P32,median,see metric,Percentile or median using the indicated weights,0
+P32,q84,see metric,Percentile or median using the indicated weights,0
+P32,q95,see metric,Percentile or median using the indicated weights,0
+P33,altitude_km,km,Vertical grid level,0
+P33,lat-87.5,µm,"Local effective radius, blank if absent",6
+P33,lat-82.5,µm,"Local effective radius, blank if absent",6
+P33,lat-77.5,µm,"Local effective radius, blank if absent",6
+P33,lat-72.5,µm,"Local effective radius, blank if absent",6
+P33,lat-67.5,µm,"Local effective radius, blank if absent",7
+P33,lat-62.5,µm,"Local effective radius, blank if absent",7
+P33,lat-57.5,µm,"Local effective radius, blank if absent",8
+P33,lat-52.5,µm,"Local effective radius, blank if absent",8
+P33,lat-47.5,µm,"Local effective radius, blank if absent",9
+P33,lat-42.5,µm,"Local effective radius, blank if absent",10
+P33,lat-37.5,µm,"Local effective radius, blank if absent",11
+P33,lat-32.5,µm,"Local effective radius, blank if absent",14
+P33,lat-27.5,µm,"Local effective radius, blank if absent",19
+P33,lat-22.5,µm,"Local effective radius, blank if absent",21
+P33,lat-17.5,µm,"Local effective radius, blank if absent",22
+P33,lat-12.5,µm,"Local effective radius, blank if absent",22
+P33,lat-7.5,µm,"Local effective radius, blank if absent",22
+P33,lat-2.5,µm,"Local effective radius, blank if absent",22
+P33,lat+2.5,µm,"Local effective radius, blank if absent",22
+P33,lat+7.5,µm,"Local effective radius, blank if absent",22
+P33,lat+12.5,µm,"Local effective radius, blank if absent",22
+P33,lat+17.5,µm,"Local effective radius, blank if absent",22
+P33,lat+22.5,µm,"Local effective radius, blank if absent",21
+P33,lat+27.5,µm,"Local effective radius, blank if absent",19
+P33,lat+32.5,µm,"Local effective radius, blank if absent",15
+P33,lat+37.5,µm,"Local effective radius, blank if absent",12
+P33,lat+42.5,µm,"Local effective radius, blank if absent",11
+P33,lat+47.5,µm,"Local effective radius, blank if absent",10
+P33,lat+52.5,µm,"Local effective radius, blank if absent",10
+P33,lat+57.5,µm,"Local effective radius, blank if absent",8
+P33,lat+62.5,µm,"Local effective radius, blank if absent",7
+P33,lat+67.5,µm,"Local effective radius, blank if absent",7
+P33,lat+72.5,µm,"Local effective radius, blank if absent",6
+P33,lat+77.5,µm,"Local effective radius, blank if absent",6
+P33,lat+82.5,µm,"Local effective radius, blank if absent",6
+P33,lat+87.5,µm,"Local effective radius, blank if absent",6
+P34,altitude_km,km,Vertical grid level,0
+P34,lat-87.5,µm,"Local effective radius, blank if absent",6
+P34,lat-82.5,µm,"Local effective radius, blank if absent",6
+P34,lat-77.5,µm,"Local effective radius, blank if absent",6
+P34,lat-72.5,µm,"Local effective radius, blank if absent",6
+P34,lat-67.5,µm,"Local effective radius, blank if absent",7
+P34,lat-62.5,µm,"Local effective radius, blank if absent",7
+P34,lat-57.5,µm,"Local effective radius, blank if absent",8
+P34,lat-52.5,µm,"Local effective radius, blank if absent",8
+P34,lat-47.5,µm,"Local effective radius, blank if absent",9
+P34,lat-42.5,µm,"Local effective radius, blank if absent",10
+P34,lat-37.5,µm,"Local effective radius, blank if absent",11
+P34,lat-32.5,µm,"Local effective radius, blank if absent",14
+P34,lat-27.5,µm,"Local effective radius, blank if absent",19
+P34,lat-22.5,µm,"Local effective radius, blank if absent",21
+P34,lat-17.5,µm,"Local effective radius, blank if absent",22
+P34,lat-12.5,µm,"Local effective radius, blank if absent",22
+P34,lat-7.5,µm,"Local effective radius, blank if absent",22
+P34,lat-2.5,µm,"Local effective radius, blank if absent",22
+P34,lat+2.5,µm,"Local effective radius, blank if absent",22
+P34,lat+7.5,µm,"Local effective radius, blank if absent",22
+P34,lat+12.5,µm,"Local effective radius, blank if absent",22
+P34,lat+17.5,µm,"Local effective radius, blank if absent",22
+P34,lat+22.5,µm,"Local effective radius, blank if absent",21
+P34,lat+27.5,µm,"Local effective radius, blank if absent",19
+P34,lat+32.5,µm,"Local effective radius, blank if absent",15
+P34,lat+37.5,µm,"Local effective radius, blank if absent",12
+P34,lat+42.5,µm,"Local effective radius, blank if absent",11
+P34,lat+47.5,µm,"Local effective radius, blank if absent",10
+P34,lat+52.5,µm,"Local effective radius, blank if absent",10
+P34,lat+57.5,µm,"Local effective radius, blank if absent",8
+P34,lat+62.5,µm,"Local effective radius, blank if absent",7
+P34,lat+67.5,µm,"Local effective radius, blank if absent",7
+P34,lat+72.5,µm,"Local effective radius, blank if absent",6
+P34,lat+77.5,µm,"Local effective radius, blank if absent",6
+P34,lat+82.5,µm,"Local effective radius, blank if absent",6
+P34,lat+87.5,µm,"Local effective radius, blank if absent",6
+P37,region,label or source text,region,0
+P37,member,label or source text,member,0
+P37,anomaly_536_degC,°C,Summer anomaly or supplied summary. Paired direction is 540 minus 536.,0
+P37,anomaly_540_degC,°C,Summer anomaly or supplied summary. Paired direction is 540 minus 536.,0
+P37,paired_anomaly_540_minus_536_degC,°C,Summer anomaly or supplied summary. Paired direction is 540 minus 536.,0
+P38,region,label or source text,region,0
+P38,n_members,count,n members,0
+P38,paired_540_minus_536_median_degC,°C,Summer anomaly or supplied summary. Paired direction is 540 minus 536.,0
+P38,p10_degC,°C,Summer anomaly or supplied summary. Paired direction is 540 minus 536.,0
+P38,p90_degC,°C,Summer anomaly or supplied summary. Paired direction is 540 minus 536.,0
+P38,count_positive,count,count positive,0
+P39,site,label or source text,site,0
+P39,year,CE,Calendar year CE in the original reconstruction.,0
+P39,anomaly_degC,°C,Unsmoothed June to August temperature anomaly. The anomaly reference remains unresolved.,0
+P39,reported_lower_degC,°C,Supplied lower bound of unsmoothed JJA anomaly. See uncertainty_type.,0
+P39,reported_upper_degC,°C,Supplied upper bound of unsmoothed JJA anomaly. See uncertainty_type.,0
+P39,uncertainty_type,label or source text,"Half RMSE using Central Europe for Alps, own series with resampling for Altai.",0
+P39,season,label or source text,season,0
+P39,calibration_as_recorded,label or source text,Scaling interval in the source metadata. Do not infer a zero reference.,0
+P39,dataset,label or source text,dataset,0
+P39,repository,label or source text,repository,0
+P39,doi,label or source text,Associated journal article. See dataset_doi for the archived data.,0
+P39,raw_source_label,label or source text,raw source label,0
+P39,event_year,boolean,Flag for 536 and 540 CE,0
+P39,dataset_doi,DOI,"NOAA study 19884, two records subset to 530 to 550 CE inclusive.",0
+P40,Region,label or source text,Region,0
+P40,Chronology_Scale,label or source text,Chronology Scale,0
+P40,Start_CE,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+P40,End_CE,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+P40,Display_Start,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+P40,Display_End,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+P40,Source,label or source text,Source,0
+P41,Event,CE,"Event year, calendar year or chronology endpoint. Display values are rounded.",0
+P41,Hemisphere,label or source text,Hemisphere,0
+P41,Evidence_Object,label or source text,Evidence Object,0
+P41,Aggregation,label or source text,Aggregation,0
+P41,Core_Count,count with qualifiers,Inspect evidence object and aggregation before using counts,0

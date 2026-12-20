@@ -1,0 +1,1529 @@
+{
+  "cases": [
+    {
+      "SW_max_source_column_error": 3.3306690738754696e-16,
+      "draw": "536_C56_H30_JAN_D125",
+      "event": 536,
+      "injected_TgS": 22.952164,
+      "ir_max_bin_sum_error": 1.1102230246251565e-16,
+      "pair": {
+        "namelist_only": true,
+        "restart_equivalence": "UNVERIFIED",
+        "steps": 70272,
+        "time_step_s": 450
+      },
+      "sw_max_bin_sum_error": 5.551115123125783e-16
+    },
+    {
+      "SW_max_source_column_error": 2.220446049250313e-16,
+      "draw": "540_C15_H30_JAN_D125",
+      "event": 540,
+      "injected_TgS": 34.762802,
+      "ir_max_bin_sum_error": 8.326672684688674e-17,
+      "pair": {
+        "namelist_only": true,
+        "restart_equivalence": "UNVERIFIED",
+        "steps": 70272,
+        "time_step_s": 450
+      },
+      "sw_max_bin_sum_error": 6.661338147750939e-16
+    }
+  ],
+  "historical_rows_checked": {
+    "July_layer_tau": 376,
+    "L47": 188,
+    "band_month": 2160
+  },
+  "july": [
+    {
+      "aod": 0.875420964453571,
+      "band": 1,
+      "event": 536,
+      "file_lat_deg": -69.92539657894737,
+      "fraction_above_250hPa": 0.0,
+      "grid_lat_deg": 69.946081,
+      "month": 7,
+      "row": 11,
+      "source_fraction": 0.855143168978477,
+      "surface_Pa": 101325,
+      "variant": "archive"
+    },
+    {
+      "aod": 0.6421685276290263,
+      "band": 10,
+      "event": 536,
+      "file_lat_deg": -69.92539657894737,
+      "fraction_above_250hPa": 0.0,
+      "grid_lat_deg": 69.946081,
+      "month": 7,
+      "row": 11,
+      "source_fraction": 0.8660423628536352,
+      "surface_Pa": 101325,
+      "variant": "archive"
+    },
+    {
+      "aod": 0.875420964453571,
+      "band": 1,
+      "event": 536,
+      "file_lat_deg": -69.92539657894737,
+      "fraction_above_250hPa": 0.8864870867561898,
+      "grid_lat_deg": 69.946081,
+      "month": 7,
+      "row": 11,
+      "source_fraction": 0.855143168978477,
+      "surface_Pa": 101325,
+      "variant": "cap40"
+    },
+    {
+      "aod": 0.6421685276290263,
+      "band": 10,
+      "event": 536,
+      "file_lat_deg": -69.92539657894737,
+      "fraction_above_250hPa": 0.8947705829065814,
+      "grid_lat_deg": 69.946081,
+      "month": 7,
+      "row": 11,
+      "source_fraction": 0.8660423628536352,
+      "surface_Pa": 101325,
+      "variant": "cap40"
+    },
+    {
+      "aod": 0.875420964453571,
+      "band": 1,
+      "event": 536,
+      "file_lat_deg": -69.92539657894737,
+      "fraction_above_250hPa": 0.0,
+      "grid_lat_deg": 69.946081,
+      "month": 7,
+      "row": 11,
+      "source_fraction": 0.855143168978477,
+      "surface_Pa": 70000,
+      "variant": "archive"
+    },
+    {
+      "aod": 0.6421685276290263,
+      "band": 10,
+      "event": 536,
+      "file_lat_deg": -69.92539657894737,
+      "fraction_above_250hPa": 0.0,
+      "grid_lat_deg": 69.946081,
+      "month": 7,
+      "row": 11,
+      "source_fraction": 0.8660423628536352,
+      "surface_Pa": 70000,
+      "variant": "archive"
+    },
+    {
+      "aod": 0.875420964453571,
+      "band": 1,
+      "event": 536,
+      "file_lat_deg": -69.92539657894737,
+      "fraction_above_250hPa": 0.8676257878016058,
+      "grid_lat_deg": 69.946081,
+      "month": 7,
+      "row": 11,
+      "source_fraction": 0.855143168978477,
+      "surface_Pa": 70000,
+      "variant": "cap40"
+    },
+    {
+      "aod": 0.6421685276290263,
+      "band": 10,
+      "event": 536,
+      "file_lat_deg": -69.92539657894737,
+      "fraction_above_250hPa": 0.8772019853573585,
+      "grid_lat_deg": 69.946081,
+      "month": 7,
+      "row": 11,
+      "source_fraction": 0.8660423628536352,
+      "surface_Pa": 70000,
+      "variant": "cap40"
+    },
+    {
+      "aod": 0.6500626685844746,
+      "band": 1,
+      "event": 540,
+      "file_lat_deg": -4.661693105263154,
+      "fraction_above_250hPa": 0.0,
+      "grid_lat_deg": 4.66315,
+      "month": 7,
+      "row": 46,
+      "source_fraction": 1.0,
+      "surface_Pa": 101325,
+      "variant": "archive"
+    },
+    {
+      "aod": 0.41507893596646395,
+      "band": 10,
+      "event": 540,
+      "file_lat_deg": -4.661693105263154,
+      "fraction_above_250hPa": 0.0,
+      "grid_lat_deg": 4.66315,
+      "month": 7,
+      "row": 46,
+      "source_fraction": 1.0,
+      "surface_Pa": 101325,
+      "variant": "archive"
+    },
+    {
+      "aod": 0.6500626685844746,
+      "band": 1,
+      "event": 540,
+      "file_lat_deg": -4.661693105263154,
+      "fraction_above_250hPa": 1.0,
+      "grid_lat_deg": 4.66315,
+      "month": 7,
+      "row": 46,
+      "source_fraction": 1.0,
+      "surface_Pa": 101325,
+      "variant": "cap40"
+    },
+    {
+      "aod": 0.41507893596646395,
+      "band": 10,
+      "event": 540,
+      "file_lat_deg": -4.661693105263154,
+      "fraction_above_250hPa": 1.0,
+      "grid_lat_deg": 4.66315,
+      "month": 7,
+      "row": 46,
+      "source_fraction": 1.0,
+      "surface_Pa": 101325,
+      "variant": "cap40"
+    },
+    {
+      "aod": 0.6500626685844746,
+      "band": 1,
+      "event": 540,
+      "file_lat_deg": -4.661693105263154,
+      "fraction_above_250hPa": 0.0,
+      "grid_lat_deg": 4.66315,
+      "month": 7,
+      "row": 46,
+      "source_fraction": 1.0,
+      "surface_Pa": 70000,
+      "variant": "archive"
+    },
+    {
+      "aod": 0.41507893596646395,
+      "band": 10,
+      "event": 540,
+      "file_lat_deg": -4.661693105263154,
+      "fraction_above_250hPa": 0.0,
+      "grid_lat_deg": 4.66315,
+      "month": 7,
+      "row": 46,
+      "source_fraction": 1.0,
+      "surface_Pa": 70000,
+      "variant": "archive"
+    },
+    {
+      "aod": 0.6500626685844746,
+      "band": 1,
+      "event": 540,
+      "file_lat_deg": -4.661693105263154,
+      "fraction_above_250hPa": 1.0,
+      "grid_lat_deg": 4.66315,
+      "month": 7,
+      "row": 46,
+      "source_fraction": 1.0,
+      "surface_Pa": 70000,
+      "variant": "cap40"
+    },
+    {
+      "aod": 0.41507893596646395,
+      "band": 10,
+      "event": 540,
+      "file_lat_deg": -4.661693105263154,
+      "fraction_above_250hPa": 1.0000000000000002,
+      "grid_lat_deg": 4.66315,
+      "month": 7,
+      "row": 46,
+      "source_fraction": 1.0,
+      "surface_Pa": 70000,
+      "variant": "cap40"
+    }
+  ],
+  "method": "monthly static L47, uniform temperature, extinction only",
+  "production_ready": false,
+  "schema": 1,
+  "status": "ARCHIVED_PLACEMENT_FAILED",
+  "tests": [
+    {
+      "archive": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "event": 536,
+      "first_L47_on_bin40": 34,
+      "positive": 0,
+      "pressure_Pa": 101325,
+      "reverse_only": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "spectral": "sw",
+      "year": 535
+    },
+    {
+      "archive": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "event": 536,
+      "first_L47_on_bin40": 38,
+      "positive": 0,
+      "pressure_Pa": 70000,
+      "reverse_only": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "spectral": "sw",
+      "year": 535
+    },
+    {
+      "archive": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "event": 536,
+      "first_L47_on_bin40": null,
+      "positive": 0,
+      "pressure_Pa": 45000,
+      "reverse_only": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "spectral": "sw",
+      "year": 535
+    },
+    {
+      "archive": {
+        "fraction_above_250hPa_range": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 1.0,
+        "max_closure_error": 4.440892098500626e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7602088838300348,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.049115664028899,
+        "max_closure_error": 3.3306690738754696e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 16128,
+        "worst_SW": {
+          "band": 1,
+          "file_aod": 0.0010262144670046955,
+          "month": 1,
+          "replay_fraction": 0.7602088838300348,
+          "row": 1,
+          "source_fraction": 0.7110932198011358
+        }
+      },
+      "event": 536,
+      "first_L47_on_bin40": 34,
+      "positive": 16128,
+      "pressure_Pa": 101325,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7604526173509573,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.0511210004090632,
+        "max_closure_error": 3.3306690738754696e-16,
+        "nonzero_above_source_top": 16128,
+        "surviving_columns_with_any_tau_above_250hPa": 16128
+      },
+      "spectral": "sw",
+      "year": 536
+    },
+    {
+      "archive": {
+        "fraction_above_250hPa_range": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 1.0,
+        "max_closure_error": 3.3306690738754696e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7247755001852199,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.02386676292707912,
+        "max_closure_error": 4.440892098500626e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 16128,
+        "worst_SW": {
+          "band": 1,
+          "file_aod": 0.000790644819864558,
+          "month": 1,
+          "replay_fraction": 0.9640615758367929,
+          "row": 20,
+          "source_fraction": 0.9401948129097137
+        }
+      },
+      "event": 536,
+      "first_L47_on_bin40": 38,
+      "positive": 16128,
+      "pressure_Pa": 70000,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7250418401501061,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.023990745423152604,
+        "max_closure_error": 4.440892098500626e-16,
+        "nonzero_above_source_top": 16128,
+        "surviving_columns_with_any_tau_above_250hPa": 16128
+      },
+      "spectral": "sw",
+      "year": 536
+    },
+    {
+      "archive": {
+        "lost": 16128,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7395134631717207,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.029218014584912466,
+        "max_closure_error": 4.440892098500626e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 16128,
+        "worst_SW": {
+          "band": 1,
+          "file_aod": 0.9835220069487027,
+          "month": 11,
+          "replay_fraction": 0.775627689938291,
+          "row": 9,
+          "source_fraction": 0.7464096753533785
+        }
+      },
+      "event": 536,
+      "first_L47_on_bin40": null,
+      "positive": 16128,
+      "pressure_Pa": 45000,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7397846763467715,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.03321426187900445,
+        "max_closure_error": 4.440892098500626e-16,
+        "nonzero_above_source_top": 16128,
+        "surviving_columns_with_any_tau_above_250hPa": 16128
+      },
+      "spectral": "sw",
+      "year": 536
+    },
+    {
+      "archive": {
+        "fraction_above_250hPa_range": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 1.0,
+        "max_closure_error": 3.3306690738754696e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7168682134614722,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.0511089232099976,
+        "max_closure_error": 3.3306690738754696e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 16128,
+        "worst_SW": {
+          "band": 1,
+          "file_aod": 0.25445426244296165,
+          "month": 12,
+          "replay_fraction": 0.7246725015543481,
+          "row": 9,
+          "source_fraction": 0.6735635783443505
+        }
+      },
+      "event": 536,
+      "first_L47_on_bin40": 34,
+      "positive": 16128,
+      "pressure_Pa": 101325,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7169149955029788,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.05259439978146696,
+        "max_closure_error": 3.3306690738754696e-16,
+        "nonzero_above_source_top": 16128,
+        "surviving_columns_with_any_tau_above_250hPa": 16128
+      },
+      "spectral": "sw",
+      "year": 537
+    },
+    {
+      "archive": {
+        "fraction_above_250hPa_range": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 1.0,
+        "max_closure_error": 3.3306690738754696e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.6788538454977414,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.028865283165642297,
+        "max_closure_error": 2.220446049250313e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 16128,
+        "worst_SW": {
+          "band": 1,
+          "file_aod": 0.16235905396298514,
+          "month": 12,
+          "replay_fraction": 0.9547516764971438,
+          "row": 20,
+          "source_fraction": 0.9258863933315015
+        }
+      },
+      "event": 536,
+      "first_L47_on_bin40": 38,
+      "positive": 16128,
+      "pressure_Pa": 70000,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.6789037795153365,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.02889682283631223,
+        "max_closure_error": 3.3306690738754696e-16,
+        "nonzero_above_source_top": 16128,
+        "surviving_columns_with_any_tau_above_250hPa": 16128
+      },
+      "spectral": "sw",
+      "year": 537
+    },
+    {
+      "archive": {
+        "lost": 16128,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.6933592125999319,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.02986428834755961,
+        "max_closure_error": 4.440892098500626e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 16128,
+        "worst_SW": {
+          "band": 1,
+          "file_aod": 0.03448560667979894,
+          "month": 7,
+          "replay_fraction": 0.8038977711390454,
+          "row": 87,
+          "source_fraction": 0.7740334827914858
+        }
+      },
+      "event": 536,
+      "first_L47_on_bin40": null,
+      "positive": 16128,
+      "pressure_Pa": 45000,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.6934109708436266,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.03343660996049247,
+        "max_closure_error": 4.440892098500626e-16,
+        "nonzero_above_source_top": 16128,
+        "surviving_columns_with_any_tau_above_250hPa": 16128
+      },
+      "spectral": "sw",
+      "year": 537
+    },
+    {
+      "archive": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "event": 536,
+      "first_L47_on_bin40": 34,
+      "positive": 0,
+      "pressure_Pa": 101325,
+      "reverse_only": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "spectral": "ir",
+      "year": 535
+    },
+    {
+      "archive": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "event": 536,
+      "first_L47_on_bin40": 38,
+      "positive": 0,
+      "pressure_Pa": 70000,
+      "reverse_only": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "spectral": "ir",
+      "year": 535
+    },
+    {
+      "archive": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "event": 536,
+      "first_L47_on_bin40": null,
+      "positive": 0,
+      "pressure_Pa": 45000,
+      "reverse_only": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "spectral": "ir",
+      "year": 535
+    },
+    {
+      "archive": {
+        "fraction_above_250hPa_range": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "max_closure_error": 8.326672684688674e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7393480075561861,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 1.1102230246251565e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "event": 536,
+      "first_L47_on_bin40": 34,
+      "positive": 18432,
+      "pressure_Pa": 101325,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7395513659760699,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_closure_error": 8.326672684688674e-17,
+        "nonzero_above_source_top": 18432,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "spectral": "ir",
+      "year": 536
+    },
+    {
+      "archive": {
+        "fraction_above_250hPa_range": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "max_closure_error": 8.326672684688674e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7025783251608125,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 8.326672684688674e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "event": 536,
+      "first_L47_on_bin40": 38,
+      "positive": 18432,
+      "pressure_Pa": 70000,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7027980136255958,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 5.551115123125783e-17,
+        "nonzero_above_source_top": 18432,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "spectral": "ir",
+      "year": 536
+    },
+    {
+      "archive": {
+        "lost": 18432,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7172625823209758,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 1.1102230246251565e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "event": 536,
+      "first_L47_on_bin40": null,
+      "positive": 18432,
+      "pressure_Pa": 45000,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7174882871518475,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 1.1102230246251565e-16,
+        "nonzero_above_source_top": 18432,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "spectral": "ir",
+      "year": 536
+    },
+    {
+      "archive": {
+        "fraction_above_250hPa_range": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "max_closure_error": 5.551115123125783e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7072401103119831,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 8.326672684688674e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "event": 536,
+      "first_L47_on_bin40": 34,
+      "positive": 18432,
+      "pressure_Pa": 101325,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7075224159622797,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_closure_error": 5.551115123125783e-17,
+        "nonzero_above_source_top": 18432,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "spectral": "ir",
+      "year": 537
+    },
+    {
+      "archive": {
+        "fraction_above_250hPa_range": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "max_closure_error": 5.551115123125783e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.6690102663940831,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 8.326672684688674e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "event": 536,
+      "first_L47_on_bin40": 38,
+      "positive": 18432,
+      "pressure_Pa": 70000,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.6693097002579775,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 5.551115123125783e-17,
+        "nonzero_above_source_top": 18432,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "spectral": "ir",
+      "year": 537
+    },
+    {
+      "archive": {
+        "lost": 18432,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.683724272142021,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 1.1102230246251565e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "event": 536,
+      "first_L47_on_bin40": null,
+      "positive": 18432,
+      "pressure_Pa": 45000,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.684035100995914,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 8.326672684688674e-17,
+        "nonzero_above_source_top": 18432,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "spectral": "ir",
+      "year": 537
+    },
+    {
+      "archive": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "event": 540,
+      "first_L47_on_bin40": 34,
+      "positive": 0,
+      "pressure_Pa": 101325,
+      "reverse_only": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "spectral": "sw",
+      "year": 539
+    },
+    {
+      "archive": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "event": 540,
+      "first_L47_on_bin40": 38,
+      "positive": 0,
+      "pressure_Pa": 70000,
+      "reverse_only": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "spectral": "sw",
+      "year": 539
+    },
+    {
+      "archive": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "event": 540,
+      "first_L47_on_bin40": null,
+      "positive": 0,
+      "pressure_Pa": 45000,
+      "reverse_only": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "spectral": "sw",
+      "year": 539
+    },
+    {
+      "archive": {
+        "fraction_above_250hPa_range": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 1.0,
+        "max_closure_error": 2.7755575615628914e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7602088838300348,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.049115664028899,
+        "max_closure_error": 2.220446049250313e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 16128,
+        "worst_SW": {
+          "band": 1,
+          "file_aod": 0.0010262144670046955,
+          "month": 1,
+          "replay_fraction": 0.7602088838300348,
+          "row": 1,
+          "source_fraction": 0.7110932198011358
+        }
+      },
+      "event": 540,
+      "first_L47_on_bin40": 34,
+      "positive": 16128,
+      "pressure_Pa": 101325,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7604526173509573,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.05008557260565771,
+        "max_closure_error": 2.220446049250313e-16,
+        "nonzero_above_source_top": 16128,
+        "surviving_columns_with_any_tau_above_250hPa": 16128
+      },
+      "spectral": "sw",
+      "year": 540
+    },
+    {
+      "archive": {
+        "fraction_above_250hPa_range": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 1.0,
+        "max_closure_error": 2.220446049250313e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7247755001852199,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.02386676292707912,
+        "max_closure_error": 2.220446049250313e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 16128,
+        "worst_SW": {
+          "band": 1,
+          "file_aod": 0.000790644819864558,
+          "month": 1,
+          "replay_fraction": 0.9640615758367929,
+          "row": 20,
+          "source_fraction": 0.9401948129097137
+        }
+      },
+      "event": 540,
+      "first_L47_on_bin40": 38,
+      "positive": 16128,
+      "pressure_Pa": 70000,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7250418401501061,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.023990745423152604,
+        "max_closure_error": 2.220446049250313e-16,
+        "nonzero_above_source_top": 16128,
+        "surviving_columns_with_any_tau_above_250hPa": 16128
+      },
+      "spectral": "sw",
+      "year": 540
+    },
+    {
+      "archive": {
+        "lost": 16128,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7395134631717207,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.028901932195040447,
+        "max_closure_error": 3.3306690738754696e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 16128,
+        "worst_SW": {
+          "band": 1,
+          "file_aod": 0.24969752824066244,
+          "month": 12,
+          "replay_fraction": 0.8249980005196893,
+          "row": 95,
+          "source_fraction": 0.7960960683246489
+        }
+      },
+      "event": 540,
+      "first_L47_on_bin40": null,
+      "positive": 16128,
+      "pressure_Pa": 45000,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7397846763467715,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.032230352764548664,
+        "max_closure_error": 2.7755575615628914e-16,
+        "nonzero_above_source_top": 16128,
+        "surviving_columns_with_any_tau_above_250hPa": 16128
+      },
+      "spectral": "sw",
+      "year": 540
+    },
+    {
+      "archive": {
+        "fraction_above_250hPa_range": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 1.0,
+        "max_closure_error": 2.220446049250313e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7289681161626312,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.050462514090569566,
+        "max_closure_error": 2.220446049250313e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 16128,
+        "worst_SW": {
+          "band": 1,
+          "file_aod": 0.4163702547806656,
+          "month": 12,
+          "replay_fraction": 0.7372820991793606,
+          "row": 9,
+          "source_fraction": 0.686819585088791
+        }
+      },
+      "event": 540,
+      "first_L47_on_bin40": 34,
+      "positive": 16128,
+      "pressure_Pa": 101325,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7289929645021298,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.051774349173417944,
+        "max_closure_error": 2.220446049250313e-16,
+        "nonzero_above_source_top": 16128,
+        "surviving_columns_with_any_tau_above_250hPa": 16128
+      },
+      "spectral": "sw",
+      "year": 541
+    },
+    {
+      "archive": {
+        "fraction_above_250hPa_range": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 1.0,
+        "max_closure_error": 2.220446049250313e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.6913330596657532,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.027914298237902258,
+        "max_closure_error": 2.220446049250313e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 16128,
+        "worst_SW": {
+          "band": 1,
+          "file_aod": 0.2749501454866778,
+          "month": 12,
+          "replay_fraction": 0.9563812901728005,
+          "row": 20,
+          "source_fraction": 0.9284669919348982
+        }
+      },
+      "event": 540,
+      "first_L47_on_bin40": 38,
+      "positive": 16128,
+      "pressure_Pa": 70000,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.6913597937971108,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.027930830314265687,
+        "max_closure_error": 2.220446049250313e-16,
+        "nonzero_above_source_top": 16128,
+        "surviving_columns_with_any_tau_above_250hPa": 16128
+      },
+      "spectral": "sw",
+      "year": 541
+    },
+    {
+      "archive": {
+        "lost": 16128,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7055934418612847,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.029923820248833,
+        "max_closure_error": 3.3306690738754696e-16,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 16128,
+        "worst_SW": {
+          "band": 1,
+          "file_aod": 0.35277775749880863,
+          "month": 8,
+          "replay_fraction": 0.7969670490016437,
+          "row": 87,
+          "source_fraction": 0.7670432287528107
+        }
+      },
+      "event": 540,
+      "first_L47_on_bin40": null,
+      "positive": 16128,
+      "pressure_Pa": 45000,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7056210919692902,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_absolute_SW_fraction_error": 0.03171451936268077,
+        "max_closure_error": 2.220446049250313e-16,
+        "nonzero_above_source_top": 16128,
+        "surviving_columns_with_any_tau_above_250hPa": 16128
+      },
+      "spectral": "sw",
+      "year": 541
+    },
+    {
+      "archive": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "event": 540,
+      "first_L47_on_bin40": 34,
+      "positive": 0,
+      "pressure_Pa": 101325,
+      "reverse_only": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "spectral": "ir",
+      "year": 539
+    },
+    {
+      "archive": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "event": 540,
+      "first_L47_on_bin40": 38,
+      "positive": 0,
+      "pressure_Pa": 70000,
+      "reverse_only": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "spectral": "ir",
+      "year": 539
+    },
+    {
+      "archive": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "event": 540,
+      "first_L47_on_bin40": null,
+      "positive": 0,
+      "pressure_Pa": 45000,
+      "reverse_only": {
+        "lost": 0,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "spectral": "ir",
+      "year": 539
+    },
+    {
+      "archive": {
+        "fraction_above_250hPa_range": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "max_closure_error": 8.326672684688674e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7673885536955478,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 5.551115123125783e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "event": 540,
+      "first_L47_on_bin40": 34,
+      "positive": 18432,
+      "pressure_Pa": 101325,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7675463242205132,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 5.551115123125783e-17,
+        "nonzero_above_source_top": 18432,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "spectral": "ir",
+      "year": 540
+    },
+    {
+      "archive": {
+        "fraction_above_250hPa_range": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "max_closure_error": 5.551115123125783e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7324393334109577,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 5.551115123125783e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "event": 540,
+      "first_L47_on_bin40": 38,
+      "positive": 18432,
+      "pressure_Pa": 70000,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7326125172912149,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 4.163336342344337e-17,
+        "nonzero_above_source_top": 18432,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "spectral": "ir",
+      "year": 540
+    },
+    {
+      "archive": {
+        "lost": 18432,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7469993915057401,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 5.551115123125783e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "event": 540,
+      "first_L47_on_bin40": null,
+      "positive": 18432,
+      "pressure_Pa": 45000,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7471754347718,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 5.551115123125783e-17,
+        "nonzero_above_source_top": 18432,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "spectral": "ir",
+      "year": 540
+    },
+    {
+      "archive": {
+        "fraction_above_250hPa_range": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "max_closure_error": 5.551115123125783e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.7078897421794617,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_closure_error": 4.163336342344337e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "event": 540,
+      "first_L47_on_bin40": 34,
+      "positive": 18432,
+      "pressure_Pa": 101325,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.7080396945876463,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_closure_error": 4.163336342344337e-17,
+        "nonzero_above_source_top": 18432,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "spectral": "ir",
+      "year": 541
+    },
+    {
+      "archive": {
+        "fraction_above_250hPa_range": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "max_closure_error": 4.163336342344337e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.6695201569611636,
+          1.0000000000000009
+        ],
+        "lost": 0,
+        "max_closure_error": 5.551115123125783e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "event": 540,
+      "first_L47_on_bin40": 38,
+      "positive": 18432,
+      "pressure_Pa": 70000,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.6696794128879442,
+          1.0000000000000004
+        ],
+        "lost": 0,
+        "max_closure_error": 5.551115123125783e-17,
+        "nonzero_above_source_top": 18432,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "spectral": "ir",
+      "year": 541
+    },
+    {
+      "archive": {
+        "lost": 18432,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 0
+      },
+      "cap40": {
+        "fraction_above_250hPa_range": [
+          0.6839361265201254,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 6.938893903907228e-17,
+        "nonzero_above_source_top": 0,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "event": 540,
+      "first_L47_on_bin40": null,
+      "positive": 18432,
+      "pressure_Pa": 45000,
+      "reverse_only": {
+        "fraction_above_250hPa_range": [
+          0.6841017354193761,
+          1.0000000000000007
+        ],
+        "lost": 0,
+        "max_closure_error": 5.551115123125783e-17,
+        "nonzero_above_source_top": 18432,
+        "surviving_columns_with_any_tau_above_250hPa": 18432
+      },
+      "spectral": "ir",
+      "year": 541
+    }
+  ]
+}

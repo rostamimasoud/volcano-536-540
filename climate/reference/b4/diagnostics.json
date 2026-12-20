@@ -1,0 +1,74 @@
+{
+  "archived_budget_inputs": {
+    "536": "4eae0c36d03cfa3489615419443e11b909c105f42c17141e6f70b979e44ebf8a",
+    "540": "5fe1501c4227da24081218493346340dd8f5e34f06f8cfbad7c8c6fdacdf319c",
+    "annual_jja_responses.csv": "d8f90f3002336c1171dbf9bc7ac560bbe0066eee1c41ac9519646cf2d54e362b",
+    "monthly_responses.csv": "7fa45305244d828a13fec04c9175cf7ea4026463253a0aab25d49254100e20ff"
+  },
+  "events": {
+    "536": {
+      "V1": {
+        "max_angle32_vs64_Wm2": 5.7219295131694103e-05,
+        "max_cell_quadrature_error": 5.204170427930421e-18
+      },
+      "V2": {
+        "max_angle32_vs64_Wm2": 5.910765996519629e-05,
+        "max_cell_quadrature_error": 1.474514954580286e-17
+      },
+      "case": "536_C56_H30_P50",
+      "optics_sha256": "ade657e90dd0de9f044b96cf117772a5218d4ead0d38108c0958b345671cac8b",
+      "radius_um": [
+        0.101,
+        0.7632156851820798
+      ],
+      "sw_column_error": 6.661338147750939e-16
+    },
+    "540": {
+      "V1": {
+        "max_angle32_vs64_Wm2": 5.670827729453709e-05,
+        "max_cell_quadrature_error": 5.204170427930421e-18
+      },
+      "V2": {
+        "max_angle32_vs64_Wm2": 5.88811614538054e-05,
+        "max_cell_quadrature_error": 1.214306433183765e-17
+      },
+      "case": "540_C15_H30_P50",
+      "optics_sha256": "db16987c254efa1f49e062e1366e2586d07750df875a04c9f033f882e2a4efa1",
+      "radius_um": [
+        0.101,
+        0.856919349744828
+      ],
+      "sw_column_error": 4.440892098500626e-16
+    }
+  },
+  "optical_source": "V1 D125 archived optical states",
+  "production_ready": false,
+  "runtime_tested": false,
+  "schema": "B4_NATIVE70_MOMENTS_TEST_ONLY",
+  "tables": {
+    "V1": {
+      "clipped_albedo": 0,
+      "grid_um": [
+        0.23000000417232513,
+        100.0
+      ],
+      "kept_radii": 61,
+      "negative_extinction": 0,
+      "raw_radii": 61,
+      "sha256": "b4995939d7b529c41b698338cb6b36eb7a74ca3105fb573e362b4b42fbb10af5",
+      "wavelengths": 29
+    },
+    "V2": {
+      "clipped_albedo": 54,
+      "grid_um": [
+        0.15000000596046448,
+        100.0
+      ],
+      "kept_radii": 63,
+      "negative_extinction": 534,
+      "raw_radii": 64,
+      "sha256": "0319b319b8eda47b8f8c3380fa42902d3af12d68811213cc784ea4fb57eb0c25",
+      "wavelengths": 298
+    }
+  }
+}

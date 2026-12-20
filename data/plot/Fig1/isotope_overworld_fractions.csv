@@ -1,0 +1,4 @@
+Event,Evidence_Type,Quantity,Value,Uncertainty,Unit,Evidence_Status,MainFigure_Eligible,Display_Text
+536,stratospheric overworld sulfate fraction (isotope mass balance),fraction of deposited volcanic sulfate from the stratospheric overworld (Tunu2013 core),0.59,0.08,fraction (1sigma),VERIFIED_PRIMARY,YES,536 CE (Tunu2013): 59 ± 8% stratospheric overworld fraction
+536,"stratospheric overworld sulfate fraction (isotope mass balance), replication core",fraction of deposited volcanic sulfate from the stratospheric overworld (NEEM-2011-S1 core),0.5,0.08,fraction (1sigma),VERIFIED_PRIMARY,YES,"536 CE (NEEM-2011-S1, replication): 50 ± 8% stratospheric overworld fraction"
+540,"isotope pattern classification (qualitative, not a fraction)",delta34S-Delta33S correlation pattern vs known tropical eruptions,qualitative match (r2>0.9 pattern),,n/a (pattern comparison),VERIFIED_PRIMARY,NO,540 CE: no published fraction -- qualitative tropical-pattern match only

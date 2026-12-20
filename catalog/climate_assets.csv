@@ -1,0 +1,20 @@
+id,repository_file,stage,scope,purpose,related_code,rows,columns,sha256,release
+C01,climate/reference/input_sha256.json,B2,HASH_REGISTER,Names and digests for external input archives.,climate/audit.py,,,ad1c6a1fa8b16e47a57594f2917d8448267c6c703882da3a6a3ecc40ee4f6400,HOLD
+C02,climate/reference/evidence_sha256.json,B2,HASH_REGISTER,Historical references and original regression tables.,climate/compare_tables.py,,,a542a5db28f374139871e792bae2231bc760c42e2e6a15028e02b77d6d8d6e54,HOLD
+C03,climate/reference/l47.json,B2,REFERENCE_GRID,Hybrid level coefficients used across the offline checks.,climate/vertical.py,,,65269b46936bb0188f3cb40c00e7e60771e8f62c333b4a406359580c14d11660,HOLD
+C04,climate/reference/replay.json,B2,ARCHIVED_PLACEMENT_FAILED,Offline replay of the archived midpoint lookup.,climate/audit.py,,,86748da04a9e3d666f0e55088b1e76b262c0761feb2a4bf0272fcf7b2de975ea,HOLD
+C05,climate/reference/spectral_sources.json,B3,HASH_REGISTER,"Original lookup table, converter and comparison records.",climate/b3.py,,,4e6db999391ef514f502232f35cda0291dde1426b5c4495d45968c54eae8f494,HOLD
+C06,climate/reference/b3.json,B3,OFFLINE_ONLY,"Vertical transfer, wavelength and time probes before B4.",climate/b3.py,,,320f18b74750805da68efb22612059e4c717012a266a21a4c19ddb2369c6b6fb,HOLD
+C07,climate/reference/b3_vertical.csv,B3,OFFLINE_ONLY,"Transfer comparisons indexed by event, year, spectral range and surface pressure.",climate/b3_tables.py,24,12,2bdbff1355c2fb94d8a76faea1bda561ceb37a62cad690b122e194c5eba0980b,HOLD
+C08,climate/reference/b3_lw_bands.csv,B3,OFFLINE_ONLY,Reference wavelength comparison by event and longwave band.,climate/b3_tables.py,32,11,6ff68ef17298813f7eef23ae747f9821fc48ea04a37563e3b401ba8ad51f8cf7,HOLD
+C09,climate/reference/b4/diagnostics.json,B4,OFFLINE_ONLY,"Optical table, source and archive digests and checks.",climate/b4.py,,,5b1d2bb68264e5672cca6d973f454573e2caa0a2b4b81edebd53e5b9291b6299,HOLD
+C10,climate/reference/b4/bundle_manifest.csv,B4,MANIFEST_ONLY,Metadata for private candidate NetCDF files. No candidate binaries included.,climate/b4.py,24,3,14c19f9d27fdc10720f24945dab15804faa6fb4a865377f0e2d14a54368cc7e4,HOLD
+C11,climate/reference/b4/native_placement.csv,B4,OFFLINE_ONLY,Column transfer and pressure stress checks.,climate/native.py,24,9,9cfcc1e6d09f3cf14f74070700c9671afa853af797cfd224c2da93983973b5cc,HOLD
+C12,climate/reference/b4/thermal_check.csv,B4,OFFLINE_ONLY,Angular integration and spectral weight checks.,climate/thermal_check.py,48,10,94cacb2cdba19213cd2d7d9b52622fdef7798bd262f13117a14f8e9b0e5667b1,HOLD
+C13,climate/reference/b4/archived_budget.csv,B4,ARCHIVED_PLACEMENT_FAILED,Historical budget regression only. Excluded from the B4 plot.,climate/budget.py,42,9,d08a3d45076df68b408965236de15ba0634234f25376187e593468fdec72421a,HOLD
+C14,climate/reference/b4/profile.csv,B4,FIXED_PROFILE_LW_ONLY,Panel a. Cumulative V1 absorption at layer interfaces.,climate/b4_profile.py,48,5,9631d52bf8754d54b3806ac753aafdc991f1748dad509d57bd841cd061e149f7,HOLD
+C15,climate/reference/b4/thermal_bands.csv,B4,OPTICAL_DEPTH_ONLY,Panel b. Annual global band absorption with alternate thermal tables.,climate/b4.py,32,6,a3d6d7f3e4ab5c7a090cc4d7e3875896800811c0c790c63d8ea5fe1827ace1ea,HOLD
+C16,climate/reference/b4/fixed_profile_lw.csv,B4,FIXED_PROFILE_LW_ONLY,Panels c and d use two of the four regions and only the annual rows.,climate/b4.py,32,8,d2e78cc5964ddddad7f0eb053b183724fbd088987f900f99c20ecb1872f0564f,HOLD
+C17,climate/reference/b4/diagnostic.png,B4,OFFLINE_FIGURE,Four-panel diagnostic. Preview.,climate/plot_b4.py,,,85300e63418cf73eddf2b961ee8a89f22672b4c62f6791777dbe58976fac3056,HOLD
+C18,climate/reference/b4/diagnostic.pdf,B4,OFFLINE_FIGURE,Four-panel diagnostic. Vector version.,climate/plot_b4.py,,,b596d3222c9256d44ba11432e3fd84ce4c91b1230c3f173acd773e46701c9553,HOLD
+C19,climate/reference/b4/diagnostic.svg,B4,OFFLINE_FIGURE,Four-panel diagnostic. Editable vector version.,climate/plot_b4.py,,,f63fb1eabbe68cb86958227af7f9b5d46e4f2a37b302c6b2d9914bb9cb9aecbb,HOLD

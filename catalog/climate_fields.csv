@@ -1,0 +1,74 @@
+dataset,column,unit_or_type,meaning,empty_cells
+C07,event,CE,Event year.,0
+C07,year,CE,Calendar year sampled for the event.,0
+C07,radiation,category,Shortwave or thermal infrared branch as stored.,0
+C07,surface_Pa,Pa,Surface pressure for the test column.,0
+C07,max_abs_moment_error_24months,1,Maximum absolute column moment residual across both years.,0
+C07,cap40_minus_split40_max_abs_pp,percentage points,Largest absolute difference between the two named vertical schemes. Blank where the comparison is unavailable.,0
+C07,mid47_minus_split40_max_abs_pp,percentage points,Largest absolute difference between the two named vertical schemes. Blank where the comparison is unavailable.,0
+C07,cap40_minus_centre70_max_abs_pp,percentage points,Largest absolute difference between the two named vertical schemes. Blank where the comparison is unavailable.,12
+C07,mid47_minus_centre70_max_abs_pp,percentage points,Largest absolute difference between the two named vertical schemes. Blank where the comparison is unavailable.,12
+C07,split40_minus_split70_max_abs_pp,percentage points,Largest absolute difference between the two named vertical schemes. Blank where the comparison is unavailable.,12
+C07,native_to_mid47_minus_split70_max_abs_pp,percentage points,Largest absolute difference between the two named vertical schemes. Blank where the comparison is unavailable.,12
+C07,split70_minus_centre70_max_abs_pp,percentage points,Largest absolute difference between the two named vertical schemes. Blank where the comparison is unavailable.,12
+C08,event,CE,Event year.,0
+C08,band,index,One-based thermal band index.,0
+C08,lower_um,um,Covered lower or upper wavelength limit as named.,0
+C08,upper_um,um,Covered lower or upper wavelength limit as named.,0
+C08,truncated,boolean,Covered interval differs from requested band.,0
+C08,tau_from525,1,Area and time mean extinction optical depth for the indicated reference in nm.,0
+C08,tau_from550,1,Area and time mean extinction optical depth for the indicated reference in nm.,0
+C08,tau_change_pct,%,Change to the 550 nm alternative relative to the archived 525 nm input.,0
+C08,absorption_from525,1,Area and time mean absorption optical depth for the indicated reference in nm.,0
+C08,absorption_from550,1,Area and time mean absorption optical depth for the indicated reference in nm.,0
+C08,absorption_change_pct,%,Change to the 550 nm alternative relative to the archived 525 nm input.,0
+C10,file,relative path,Candidate path below the external bundle root.,0
+C10,sha256,hex,SHA-256 of candidate bytes. Digest only.,0
+C10,bytes,bytes,Size of the external candidate.,0
+C11,event,CE,Event year.,0
+C11,thermal,category,Thermal table version. Shared identifies common shortwave fields.,0
+C11,spectrum,category,Shortwave or thermal infrared branch as stored.,0
+C11,surface_Pa,Pa,Surface pressure for the test column.,0
+C11,columns,count,"Number of spectral, latitude and time combinations in the check.",0
+C11,max_abs_moment_error,1,Maximum absolute residual against the retained column moments.,0
+C11,max_below_ground_pct,%,Largest fraction of column extinction lost below the surface.,0
+C11,min_above250_midpoint_pct,%,Extremum as named of retained extinction at midpoints above 250 hPa.,0
+C11,max_above250_midpoint_pct,%,Extremum as named of retained extinction at midpoints above 250 hPa.,0
+C12,event,CE,Event year.,0
+C12,thermal,category,Thermal table version. Shared identifies common shortwave fields.,0
+C12,weight_K,K,Planck weighting temperature.,0
+C12,region,category,"GLOBAL, northern or southern extratropics (NHET or SHET), or tropics (TROP).",0
+C12,low_E3_Wm2,W m^-2,Annual outgoing LW reduction using the exponential integral for the named placement.,0
+C12,native_E3_Wm2,W m^-2,Annual outgoing LW reduction using the exponential integral for the named placement.,0
+C12,delta_E3_Wm2,W m^-2,Native minus low reduction from the exponential integral.,0
+C12,max_angle32_error_Wm2,W m^-2,Largest angular discrepancy at 250 K weighting. Blank at other weights.,32
+C12,missing_first_band_blackbody_pct,%,Fraction of blackbody exitance missing below 100 cm^-1 in the named interval.,0
+C12,missing_LW_blackbody_pct,%,Fraction of blackbody exitance missing below 100 cm^-1 in the named interval.,0
+C13,status,category,Scope restriction carried by each row.,0
+C13,period,category,Time window. M01 to M12 occur only in the archived budget. ANNUAL and JJA are separate.,0
+C13,net_down,category,"Archived downward-positive SW, LW or NET component.",0
+C13,d536_Wm2,W m^-2,Archived global paired difference for the named event. Regression only.,0
+C13,d540_Wm2,W m^-2,Archived global paired difference for the named event. Regression only.,0
+C13,dd_Wm2,W m^-2,Archived global 540 minus 536 paired contrast. Regression only.,0
+C13,NHET_contrib,W m^-2,Area-weighted contribution of the named belt to the archived global contrast.,0
+C13,tropics_contrib,W m^-2,Area-weighted contribution of the named belt to the archived global contrast.,0
+C13,SHET_contrib,W m^-2,Area-weighted contribution of the named belt to the archived global contrast.,0
+C14,pressure_hPa,hPa,Interface pressure including the top boundary.,0
+C14,low_536_pct,%,Cumulative annual global absorption fraction from the top. V1 and the named event and placement.,0
+C14,native_536_pct,%,Cumulative annual global absorption fraction from the top. V1 and the named event and placement.,0
+C14,low_540_pct,%,Cumulative annual global absorption fraction from the top. V1 and the named event and placement.,0
+C14,native_540_pct,%,Cumulative annual global absorption fraction from the top. V1 and the named event and placement.,0
+C15,event,CE,Event year.,0
+C15,band,index,One-based thermal band index.,0
+C15,archived_input_abs,1,Annual global band absorption optical depth for the named input.,0
+C15,V1_reference_abs,1,Annual global band absorption optical depth for the named input.,0
+C15,V2_reference_abs,1,Annual global band absorption optical depth for the named input.,0
+C15,V2_minus_V1_pct,%,Relative change in band absorption from V1 to V2.,0
+C16,status,category,Scope restriction carried by each row.,0
+C16,event,CE,Event year.,0
+C16,thermal,category,Thermal table version. Shared identifies common shortwave fields.,0
+C16,period,category,Time window. M01 to M12 occur only in the archived budget. ANNUAL and JJA are separate.,0
+C16,region,category,"GLOBAL, northern or southern extratropics (NHET or SHET), or tropics (TROP).",0
+C16,low_Wm2,W m^-2,Reduction in outgoing longwave flux versus the aerosol-free column for the named placement.,0
+C16,native_Wm2,W m^-2,Reduction in outgoing longwave flux versus the aerosol-free column for the named placement.,0
+C16,placement_difference_Wm2,W m^-2,"Native minus low reduction within one thermal table, event, time window and domain.",0

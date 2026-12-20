@@ -1,0 +1,5 @@
+# Offline replay tested with Python 3.11.3
+numpy==1.26.4
+netCDF4==1.7.5
+# Additional B4 exponential-integral cross-check and tests
+scipy==1.10.1

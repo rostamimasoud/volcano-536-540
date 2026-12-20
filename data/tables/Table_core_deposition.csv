@@ -1,0 +1,14 @@
+Event,Hemisphere,Core,Value,Uncertainty,Unit,Quantitative_Member,Evidence_Status,Display_Order
+536,Greenland,NEEM,101.5,5.8,kg/km2,YES,VERIFIED_PRIMARY,1
+540,Greenland,NEEM,66.1,4.0,kg/km2,YES,VERIFIED_PRIMARY,1
+536,Greenland,Dye 3,104.0,5.0,kg/km2,YES,VERIFIED_PRIMARY,2
+540,Greenland,Dye 3,100.0,7.0,kg/km2,YES,VERIFIED_PRIMARY,2
+536,Greenland,GRIP,101.0,3.0,kg/km2,YES,VERIFIED_PRIMARY,3
+540,Greenland,GRIP,61.0,4.0,kg/km2,YES,VERIFIED_PRIMARY,3
+536,Greenland,NGRIP,97.0,3.0,kg/km2,YES,VERIFIED_PRIMARY,4
+540,Greenland,NGRIP,57.0,4.0,kg/km2,YES,VERIFIED_PRIMARY,4
+536,Antarctica,WAIS,8.3,3.5,kg/km2,YES,VERIFIED_PRIMARY,5
+540,Antarctica,WAIS,33.1,4.9,kg/km2,YES,VERIFIED_PRIMARY,5
+540,Antarctica,DML05,29.2,6.3,kg/km2,YES,VERIFIED_PRIMARY,6
+540,Antarctica,DML07,43.9,15.6,kg/km2,YES,VERIFIED_PRIMARY,7
+540,Antarctica,Law Dome,37.0,1.9,kg/km2,YES,VERIFIED_PRIMARY,8

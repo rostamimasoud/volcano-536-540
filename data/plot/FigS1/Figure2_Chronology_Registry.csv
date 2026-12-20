@@ -1,0 +1,7 @@
+Region,Chronology_Scale,Start_CE,End_CE,Display_Start,Display_End,Source
+Greenland,old,529.8,531.5,529.8,531.5,Sigl et al. 2013 JGR
+Greenland,revised,536.8,538.5,536.8,538.5,Project crosswalk (Greenland)
+Antarctica,old,528.7,530.2,528.7,530.2,Sigl et al. 2013 JGR
+Antarctica,revised,537.66,539.17,537.7,539.2,Project crosswalk (Antarctica)
+Overlap,revised,537.66,538.5,537.7,538.5,Intersection of revised windows
+Antarctica,540_composite,540.3,540.3,540.3,540.3,AVS2k composite registry

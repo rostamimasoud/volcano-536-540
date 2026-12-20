@@ -1,0 +1,8 @@
+event,label,role,median_TgS,q16,q84,q02_5,q97_5
+536,536 main TF2,primary,22.5,20.928,24.454,19.621,27.003
+536,536 alternative TF1,alternative,36.933,34.745,39.406,32.812,42.262
+536,536 alternative TF4,alternative,36.684,31.595,42.597,27.334,49.256
+540,540 main TF1,primary,34.788,33.125,36.534,31.587,38.312
+540,540 counterfactual TF2,alternative,24.904,23.664,26.216,22.523,27.563
+536,536 catalog v2/v4,catalog,18.81,11.869999999999997,25.75,,
+540,540 catalog v2/v4,catalog,31.85,24.12,39.58,,

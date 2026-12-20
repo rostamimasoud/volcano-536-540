@@ -1,0 +1,5 @@
+figure,panel,id,repository_file,fields,selection,units,source_rows_used,plot_code,lines,sha256
+B4,a,C14,climate/reference/b4/profile.csv,pressure_hPa native_536_pct native_540_pct low_536_pct,Skip the first interface at zero pressure. The shared low curve uses low_536_pct.,hPa and %,47,climate/plot_b4.py,40-54,9631d52bf8754d54b3806ac753aafdc991f1748dad509d57bd841cd061e149f7
+B4,b,C15,climate/reference/b4/thermal_bands.csv,event V2_minus_V1_pct,Split by event. Preserve the order of bands 1 through 16 within each event.,%,32,climate/plot_b4.py,58-67,a3d6d7f3e4ab5c7a090cc4d7e3875896800811c0c790c63d8ea5fe1827ace1ea
+B4,c,C16,climate/reference/b4/fixed_profile_lw.csv,period region thermal event low_Wm2 native_Wm2,period=ANNUAL and region=GLOBAL,W m^-2,4,climate/plot_b4.py,69-89,d2e78cc5964ddddad7f0eb053b183724fbd088987f900f99c20ecb1872f0564f
+B4,d,C16,climate/reference/b4/fixed_profile_lw.csv,period region thermal event low_Wm2 native_Wm2,period=ANNUAL and region=NHET,W m^-2,4,climate/plot_b4.py,69-89,d2e78cc5964ddddad7f0eb053b183724fbd088987f900f99c20ecb1872f0564f

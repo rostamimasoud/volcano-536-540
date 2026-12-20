@@ -1,0 +1,10 @@
+{
+  "eva_Mie_lookuptables.nc": "b4995939d7b529c41b698338cb6b36eb7a74ca3105fb573e362b4b42fbb10af5",
+  "postproc.py": "1f36286167e37cf22d81a02b96b66b8e9ec3c320275dd422c8f009bbaf9a70ef",
+  "mo_EVA.f90": "0d9e2e0cec7fd3f5a53710c4b3df9e1273f134f94a83e38e0b6a1e9b5f219510",
+  "run_targeted_optical_recovery.py": "3fdc44937871f132dcfda2302c4e969d1fb4693a1eeda8fe201b36f198604d75",
+  "03_Direct_ext525_to_LW_Method.md": "ef957bfb04c8be50ef2fb38915b4e6a265bb256cf7a7b504d3e4f3319fddebc4",
+  "04_Direct_ext525_LW_Diagnostics.csv": "2c2533fc4e83d530a0edac9e00bc7e261186d268200fb494cfba942396f8600b",
+  "06_V1_vs_V2_LW_Optics_Comparison.csv": "184beaf34474f2c79c78596aa966335afcbc9623424f80dd987f43ddcf2f5fec",
+  "build_echam6_volcanic_forcing_v2_lwfix.py": "304dd46a780b19fb1ff0fb21d0a99390e202aedd50b4a3474f0315d87eb0f7d5"
+}

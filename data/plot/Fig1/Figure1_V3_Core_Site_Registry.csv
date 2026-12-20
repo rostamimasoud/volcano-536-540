@@ -1,0 +1,9 @@
+site,lat,lon,region,event_536,event_540,role_536,role_540,coordinate_source,confidence,notes
+NEEM,77.45,-51.06,Greenland,101.5 +/- 5.8 kg/km2,66.1 +/- 4.0 kg/km2,multi_core_mean,multi_core_mean,Toohey et al. 2016 SI Table S1,HIGH,One of four Greenland cores contributing to both event sample means
+Dye 3,65.18,-43.83,Greenland,104.0 +/- 5.0 kg/km2,100.0 +/- 7.0 kg/km2,multi_core_mean,multi_core_mean,Toohey et al. 2016 SI Table S1,HIGH,One of four Greenland cores contributing to both event sample means
+GRIP,72.58,-37.64,Greenland,101.0 +/- 3.0 kg/km2,61.0 +/- 4.0 kg/km2,multi_core_mean,multi_core_mean,Toohey et al. 2016 SI Table S1,HIGH,One of four Greenland cores contributing to both event sample means
+NGRIP,75.1,-42.32,Greenland,97.0 +/- 3.0 kg/km2,57.0 +/- 4.0 kg/km2,multi_core_mean,multi_core_mean,Toohey et al. 2016 SI Table S1,HIGH,One of four Greenland cores contributing to both event sample means
+WAIS Divide,-79.47,-112.09,Antarctica,8.3 +/- 3.5 kg/km2,33.1 +/- 4.9 kg/km2,single_core_lineage,multi_core_composite_member,Toohey et al. 2016 SI Table S1,HIGH,"The only Antarctic core with a 536 value; the single-core lineage underlying the entire 536 Antarctic side"
+DML05,-75.0,0.0,Antarctica,N/A,29.2 +/- 6.3 kg/km2,not_applicable,multi_core_composite_member,Toohey et al. 2016 SI Table S1,HIGH,N/A at 536; contributes to the 540 Antarctic composite only
+DML07,-75.5,-4.0,Antarctica,N/A,43.9 +/- 15.6 kg/km2,not_applicable,multi_core_composite_member,Toohey et al. 2016 SI Table S1,HIGH,N/A at 536; contributes to the 540 Antarctic composite only
+Law Dome,-66.72,112.8,Antarctica,N/A,37.0 +/- 1.9 kg/km2,not_applicable,multi_core_composite_member,Toohey et al. 2016 SI Table S1,HIGH,N/A at 536; contributes to the 540 Antarctic composite only

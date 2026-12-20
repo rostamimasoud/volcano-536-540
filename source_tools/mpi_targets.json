@@ -1,0 +1,10 @@
+{
+  "P37": {
+    "sha256": "20e1e9d539996ec3a09180204314b32d28e2ff59ab3c5e81ee9b519f0a9b4c7c",
+    "file": "historical_mpi_members.csv"
+  },
+  "P38": {
+    "sha256": "4be9e651ff64b674223d3d0e6512ada2b33de63c2f8d0204d08851c1c749512c",
+    "file": "historical_mpi_paired_summary.csv"
+  }
+}

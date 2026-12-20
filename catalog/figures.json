@@ -1,0 +1,232 @@
+{
+  "1": {
+    "title": "Ice-core coverage and source evidence",
+    "source_version": "v1",
+    "width_mm": 183,
+    "height_mm": 110,
+    "dpi": 600,
+    "inputs": [
+      "P18",
+      "P19",
+      "P20"
+    ],
+    "table_context": [
+      "T01"
+    ],
+    "equations": "1–3 (context only)",
+    "pdf_sha256": "b944aa5697694a3cf368b261883e9bc5457f1ba40b310506b44facb7ac976720",
+    "png_sha256": "2a8bbcbb3beac8183b655e418ef09841dcb774cd42c704b84eea7af387250302",
+    "land": {
+      "ne_50m_land.shp": "140d1419f7ace66bf0ea8ceb068cab544d413170f4e8c48e0a11bde6c978b319",
+      "ne_50m_land.shx": "c1b93ee40fe83d6322197251517c141c2c91970915ac61d7bf7a4821fc2a68d7",
+      "ne_50m_land.dbf": "d082add78c82e01b9bf422df3143ad6fbe43ca1bcb798d12a334f9e001b67bc0"
+    }
+  },
+  "2": {
+    "title": "Deposition and conditional sulfur injection",
+    "source_version": "v2B",
+    "width_mm": 183,
+    "height_mm": 120,
+    "dpi": 600,
+    "inputs": [
+      "T01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06"
+    ],
+    "table_context": [
+      "T01",
+      "T02",
+      "T03",
+      "T04"
+    ],
+    "equations": "1–16",
+    "pdf_sha256": "118a5b8ffd40271041366f94345c36ca79aa4bb2adb1af684cf202481b0689b4",
+    "png_sha256": "756b705fdb818b821f7188049da52c413f3d2b947b1a1c8ee65174c9a3441ca3"
+  },
+  "3": {
+    "title": "Aerosol evolution at 550 nm",
+    "source_version": "v1",
+    "width_mm": 183,
+    "height_mm": 150,
+    "dpi": 600,
+    "inputs": [
+      "P09",
+      "P10",
+      "P11",
+      "P12",
+      "P13",
+      "P14",
+      "P15"
+    ],
+    "table_context": [
+      "T05",
+      "T07",
+      "T08",
+      "T10"
+    ],
+    "equations": "17–23, 27",
+    "pdf_sha256": "bf9b656b793da9ba12f17ea0cb6dfed6b687471d56d54b4623aa841c8fd6aef4",
+    "png_sha256": "7f4787d491e4589c81533b30df65cf6c0bf2e402e4fe8be32d140ce06e861c53"
+  },
+  "4": {
+    "title": "Regional optical efficiency",
+    "source_version": "v1",
+    "width_mm": 183,
+    "height_mm": 90,
+    "dpi": 1000,
+    "inputs": [
+      "P07",
+      "P08"
+    ],
+    "table_context": [
+      "T05",
+      "T06",
+      "T07",
+      "T08",
+      "T10",
+      "T11"
+    ],
+    "equations": "16–18, 23–26",
+    "pdf_sha256": "d8a34239a7352e9f93e197bba64c5d5bf6afbea00520d4f4578a90cb8080eddd",
+    "png_sha256": "d1ff31c504a8a7f5c0950f867c8df6bff78fdec919e8b0d86b1eab817596d19f"
+  },
+  "5": {
+    "title": "Injection pressure and event ranking",
+    "source_version": "v1",
+    "width_mm": 183,
+    "height_mm": 65,
+    "dpi": 1000,
+    "inputs": [
+      "P16",
+      "T11"
+    ],
+    "table_context": [
+      "T07",
+      "T10",
+      "T11"
+    ],
+    "equations": "17–19, 23–25",
+    "pdf_sha256": "de3360a3abaeeb04f302ab2c534bb9db8e6b7410608d909abb57e4c30d80aa37",
+    "png_sha256": "f552ce51aca15ddff0a3d47dd8df4fd1ba6aa2b4ffd47c93222be773b4ecafdf"
+  },
+  "S1": {
+    "title": "Chronology and sampling",
+    "source_version": "v1",
+    "width_mm": 89,
+    "height_mm": 68,
+    "dpi": 1000,
+    "inputs": [
+      "P40",
+      "P41"
+    ],
+    "table_context": [
+      "T01"
+    ],
+    "equations": "None. Registry entries and interval intersection",
+    "pdf_sha256": "66a17c6be066701663c9d2683e4835e5543d7e6999347eae81b389390edd50a2",
+    "png_sha256": "a1aded1ea64e5e798b1ccc84efd20f165af93c379197510660ef7dd39bc14f2d"
+  },
+  "S2": {
+    "title": "Prior implementation and correction",
+    "source_version": "v1",
+    "width_mm": 183,
+    "height_mm": 110,
+    "dpi": 600,
+    "inputs": [
+      "P06",
+      "P22",
+      "P23",
+      "P24",
+      "P05",
+      "P03",
+      "P04"
+    ],
+    "table_context": [
+      "T03",
+      "T04",
+      "T05",
+      "T06"
+    ],
+    "equations": "8–16",
+    "pdf_sha256": "54f4f3f82c806faae7f0bbcd721674792175f614e308d8bc5277b9b8a486f041",
+    "png_sha256": "a1ece66628b954313cac749e2cb5cc516240541f9c5d2a995eb8f229e8b9eaee"
+  },
+  "S3": {
+    "title": "Ensemble spread at 550 nm",
+    "source_version": "v1",
+    "width_mm": 183,
+    "height_mm": 100,
+    "dpi": 600,
+    "inputs": [
+      "P26",
+      "P27",
+      "P28",
+      "P29",
+      "P30",
+      "P31"
+    ],
+    "table_context": [
+      "T05",
+      "T07",
+      "T10"
+    ],
+    "equations": "17–18, 21–22",
+    "pdf_sha256": "443c53d113c2c5bf8faf4d4fc67e689252101409cb14c7dcb73411d589119df2",
+    "png_sha256": "3a2fdb93c6e3a5c3299860cbbdb80afae2e7c8f2b59f216d2451532de50bb7f9"
+  },
+  "S4": {
+    "title": "Particle size and persistence",
+    "source_version": "v1",
+    "width_mm": 183,
+    "height_mm": 108,
+    "dpi": 600,
+    "inputs": [
+      "P32",
+      "P33",
+      "P34"
+    ],
+    "table_context": [
+      "T07",
+      "T10"
+    ],
+    "equations": "17–22",
+    "pdf_sha256": "2985d8530afcdb43110e7ce4c74800700d4862097e2596a1bf2b3446e42b203b",
+    "png_sha256": "a71f2886e71c663e27edb3242677104f4c1870a543ad58e169bc14327e463ad8"
+  },
+  "S5": {
+    "title": "Three-dimensional optical depth",
+    "source_version": "v1",
+    "width_mm": 183,
+    "height_mm": 80,
+    "dpi": 600,
+    "inputs": [
+      "P09",
+      "P10"
+    ],
+    "table_context": [
+      "T07"
+    ],
+    "equations": "19–22",
+    "pdf_sha256": "c45d3633ce87d5c5ccf956bb36e8fece3bddf520aedfb30962611df351dfe76c",
+    "png_sha256": "d9e8b39fcc51e9f7c7e947e822722d0779091c473ea69733b6a1bfe2bca271bd"
+  },
+  "S6": {
+    "title": "European summer context",
+    "source_version": "v1",
+    "width_mm": 183,
+    "height_mm": 77,
+    "dpi": 600,
+    "inputs": [
+      "P37",
+      "P38",
+      "P39"
+    ],
+    "table_context": [],
+    "equations": "None. Paired differences are 540 minus 536",
+    "pdf_sha256": "708e219771426ad16623598e8caf8be0b3e798cd3c2011d2869bcbfff9fe866b",
+    "png_sha256": "a35b4c68362b0021a095b393d6d1d31fd3b1e5607bde7a0218a14325657e4da0"
+  }
+}

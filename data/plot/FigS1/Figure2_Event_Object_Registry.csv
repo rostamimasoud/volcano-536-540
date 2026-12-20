@@ -1,0 +1,6 @@
+Event,Hemisphere,Evidence_Object,Aggregation,Core_Count
+536,Greenland,multi-core mean sulfate flux,MULTI_CORE_MEAN,4 (NEEM Dye-3 GRIP NGRIP per Toohey et al. 2016 Table S1)
+536,Antarctica,single-core measurement (WAIS Divide),SINGLE_CORE -> MODEL_CORRECTED_SINGLE_CORE,1 (WAIS Divide only; DML05/DML07/Law Dome all N/A at 536)
+536,Antarctica,annual sulfate series,ANNUAL_MEASUREMENT_SERIES,13 of 21 Antarctic series contain values in the 527-546 CE window
+540,Greenland,multi-core mean sulfate flux,MULTI_CORE_MEAN,4 (NEEM Dye-3 GRIP NGRIP per Toohey et al. 2016 Table S1)
+540,Antarctica,composite event (multi-core),COMPOSITE_EVENT,14 (standard error of the mean across 14 records)

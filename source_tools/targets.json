@@ -1,0 +1,18 @@
+{
+  "T01": {
+    "sha256": "f2af0ad773c2d7529261d5db443da63eee7e9b4e1071228be445eba062a2f192",
+    "file": "Table_core_deposition.csv"
+  },
+  "T03": {
+    "sha256": "733ea91218fe1c13fff23aa848591ce844316072be63b71ab32b8655f82cc2f7",
+    "file": "Table_source_inversion_branches.csv"
+  },
+  "P02": {
+    "sha256": "108986b73c4eaa43543c3d3088ef57529832e1dcc43a87305cb25172c2bcce29",
+    "file": "fig2c_sulfur_intervals_corrected.csv"
+  },
+  "P39": {
+    "sha256": "ee436d845c9788e1ede1d3ad9693c011ce9f32ebaa2c367924f1e18e1fbac336",
+    "file": "proxy_530_550.csv"
+  }
+}
