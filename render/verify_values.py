@@ -76,7 +76,7 @@ def source_check(rows):
             near(r[dest], p[branch,]["VSSI_corrected_" + src], branch)
     for branch, target in (("536_RAW_TF2", 22.500), ("540_TF1", 34.788), ("536_RAW_TF1", 36.933)):
         near(p[branch,]["VSSI_corrected_median"], target, branch)
-    print("Fig1, Fig2, FigS1 and FigS2 | sites, isotope attribution, time windows and corrected branches")
+    print("Sites, deposition, chronology and prior | sites, isotope attribution, time windows and corrected branches")
 
 
 def optical_check(rows):
@@ -143,7 +143,7 @@ def optical_check(rows):
             need(list(m) == list(lo) == list(hi) and len(m) == 38, "SAOD node alignment")
             for a, b, c in zip(lo.values(), m.values(), hi.values()):
                 need(float(a) <= float(b) <= float(c), "SAOD percentile order")
-    print("Fig3-5, FigS3 and FigS4 | 2500 draw records, 70 heights, masks, quantiles and ratios")
+    print("Optics, efficiency, pressure, uncertainty and particle size | 2500 draw records, 70 heights, masks, quantiles and ratios")
 
 
 def longwave_check(rows):
@@ -164,7 +164,7 @@ def longwave_check(rows):
             for field in ("native_Wm2", "low_Wm2"):
                 need((float(a[field]) - float(b[field])) * (1 if region == "NHET" else -1) > 0,
                      "Regional contrast")
-    print("FigS5 | paired column test, thermal bands and annual flux labels")
+    print("Longwave | paired column test, thermal bands and annual flux labels")
 
 
 def context_check(rows):
@@ -181,7 +181,7 @@ def context_check(rows):
     for site, vals in (("Alps", (-1.169779331, -1.601407114)), ("Altai", (-4.377902644, -3.738487871))):
         for year, value in zip(("536", "540"), vals):
             near(proxy[site, year]["anomaly_degC"], value, "Proxy record")
-    print("FigS6 | within-member differences and site records")
+    print("Summer context | within-member differences and site records")
 
 
 def main(root=ROOT):

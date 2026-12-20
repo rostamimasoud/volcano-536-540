@@ -5,7 +5,7 @@ from decimal import Decimal
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
-TABLE = REPO / "data/plot/FigS6/proxy_530_550.csv"
+TABLE = REPO / "data/plot/summer_context/proxy_530_550.csv"
 SOURCE = ("tempanom-JJA", "tempanom-JJA-", "tempanom-JJA+")
 TARGET = ("anomaly_degC", "reported_lower_degC", "reported_upper_degC")
 SITES = {"Alps": "alps2016temp.txt", "Altai": "altai2016temp.txt"}
