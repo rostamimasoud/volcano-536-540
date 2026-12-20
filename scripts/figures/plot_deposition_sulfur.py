@@ -15,7 +15,7 @@ import numpy as np
 from PIL import Image
 
 HERE = Path(__file__).resolve().parent
-reader = importlib.util.spec_from_file_location("frozen_fig2", HERE / "fig2_inputs.py")
+reader = importlib.util.spec_from_file_location("frozen_deposition", HERE / "deposition_inputs.py")
 old = importlib.util.module_from_spec(reader)
 reader.loader.exec_module(old)
 S = old.S

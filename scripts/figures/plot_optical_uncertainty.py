@@ -3,11 +3,11 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from figure_tools import *
 
-from plot_fig3 import annotate
+from plot_optical_fields import annotate
 D="FigS3_ensemble_spread"
 files={D:[f"saod550_lat_time_{s}_{k}_corrected.csv" for s in scens for k in ("median","q05","q95")]}
 def draw(f,opt,report):
-    report["hash_plot_fig3"]=S.sha(HERE/"plot_fig3.py")
+    report["hash_plot_optical_fields"]=S.sha(HERE/"plot_optical_fields.py")
     left=[12,94]
     axes=[axis(f,left[j%2],[8,55.8][j//2],65,33.5,k) for j,k in enumerate("abcd")]
     for j,ev in enumerate(events):

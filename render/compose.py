@@ -20,6 +20,7 @@ from matplotlib import colors
 
 HOME = Path(__file__).resolve().parent
 KEYS = "1 2 3 4 5 S1 S2 S3 S4 S5 S6".split()
+MODULES = {"1":"plot_sites_isotopes","2":"plot_deposition_sulfur","3":"plot_optical_fields","4":"plot_efficiency","5":"plot_pressure","S1":"plot_chronology","S2":"plot_prior_correction","S3":"plot_optical_uncertainty","S4":"plot_particle_size","S5":"plot_longwave","S6":"plot_summer_context"}
 LETTERS = ("abcde","abcd","abcdefg","abc","abc","ab","abcd","abcd","abcde","abcd","abc")
 DIMENSIONS = [(183,110),(183,120),(183,164),(183,90),(183,70),(89,68),
               (183,110),(183,100),(183,108),(183,119),(183,77)]
@@ -142,7 +143,7 @@ def map_profiles(f,opt,report):
     """Selected Fig. 3. Use all 70 saved heights and label the height trace separately."""
     from figure_tools import (axis, bar, check, eventkey, events, field, fmt_decimal,
         gray, grid, latitude, letter, months, scens, S, text, tint, triple, CO, LS, M)
-    from plot_fig3 import DIR, NAMES, curve, annotate
+    from plot_optical_fields import DIR, NAMES, curve, annotate
     d=opt.data/DIR
     pos=[12,94]
     top=[8,51,94]
@@ -221,7 +222,7 @@ def timeline(f,opt,report):
     """Selected Fig. S1. The timeline shares the data columns of its evidence table."""
     from figure_tools import (S, axis, check, letter, Rectangle, deep, CO, text, eventkey,
                                      gray, note, ink, light, M)
-    from plot_figS1 import D, NAMES
+    from plot_chronology import D, NAMES
     dates,obs=[S.records(opt.data/D/n) for n in NAMES]
     check(len(dates)==6 and len(obs)==5,"Registry counts")
     a=axis(f,22.3,8.7,62,23.5,"a")
@@ -281,8 +282,8 @@ def particles(f,opt,report):
     """Selected Fig. S4. Use five explicit panel labels and retain all stored masks."""
     from figure_tools import (axis, bar, check, choice, eventkey, events, field, gray, grid,
         latitude, letter, points, S, text, triple, ink, light, symbol)
-    from plot_fig3 import annotate
-    from plot_figS4 import D, NAMES
+    from plot_optical_fields import annotate
+    from plot_particle_size import D, NAMES
     d=opt.data/D
     r=S.records(d/NAMES[0])
     check(len(r)==30,"Expected 30 intervals")
@@ -439,7 +440,7 @@ def assemble(key,tmp,cache):
     supplemental=[]
     single_columns=[]
     if key=="2":
-        m=importlib.import_module("plot_fig2")
+        m=importlib.import_module("plot_deposition_sulfur")
         fig,record["panels"]=m.assemble("B",m.old.load(tmp/"Fig2_deposition_sulfur"))
         axes={a.get_label():a for a in fig.axes}
         need(len(axes)==6,"Fig. 2 plot, joint and marginal axes")
@@ -456,7 +457,7 @@ def assemble(key,tmp,cache):
         fig=T.S.canvas(w,h)
         fig.set_dpi(210)
         mpl.rcParams.update(STYLE)
-        name="plot_fig"+key
+        name=MODULES[key]
         custom={"3":map_profiles,"S1":timeline,"S4":particles,"S5":longwave}
         draw=custom[key] if key in custom else importlib.import_module(name).draw
         result={}

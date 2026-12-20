@@ -1,0 +1,4 @@
+figure,panel,id,expected_directory,expected_file,repository_file,sha256,use
+1,"a,b",P18,Fig1_evidence_design,Figure1_V3_Core_Site_Registry.csv,data/plot/Fig1/Figure1_V3_Core_Site_Registry.csv,18ce512f3f9f28a3c31801ab7a5da089ec3e8b64b506409566ff95efbd0a840b,Core coordinates in degrees and event-specific coverage
+1,"c,d",P19,Fig1_evidence_design,isotope_overworld_fractions.csv,data/plot/Fig1/isotope_overworld_fractions.csv,969468bf1e3b0f19c984fdb7fada840f22173970a592d26eba24ff5e50fec1c3,Site isotope fractions and qualitative evidence
+1,d,P20,Fig1_evidence_design,tephra_and_multiple_source_notes.csv,data/plot/Fig1/tephra_and_multiple_source_notes.csv,9992b90057792d058dadf9922e5e6b4e24e0f6910fbffa06a3d701b8f4eb734c,"Qualitative source evidence, abridged for display"

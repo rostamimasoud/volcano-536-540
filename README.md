@@ -20,8 +20,6 @@ Install the dependencies in `requirements.txt`, then run
 
 ```
 python -I -B render/verify_values.py
-python -I -B scripts/check_repository.py
-python -I -B scripts/test_repository.py
 ```
 
 The figures are redrawn with
